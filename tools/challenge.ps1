@@ -1,21 +1,39 @@
 # Build.cmd first. The full default set has eight openings x two sides x two opponents.
-param([ValidateRange(1,100)][int]$Openings = 8, [ValidateSet('nearest','focus')][string]$Mode = 'nearest', [int]$FirstSeed = 301, [switch]$KiteCheck)
+param([ValidateRange(1,100)][int]$Openings = 8, [ValidateSet('nearest','focus','weave')][string]$Mode = 'nearest', [int]$FirstSeed = 301, [switch]$KiteCheck, [switch]$Stability)
 $ErrorActionPreference = 'Stop'
+if ($Stability -and ($KiteCheck -or $PSBoundParameters.ContainsKey('Mode') -or $PSBoundParameters.ContainsKey('FirstSeed') -or $PSBoundParameters.ContainsKey('Openings'))) {
+    throw 'Use -Stability alone; it has a fixed schedule.'
+}
 Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 $env:ABC_NO_BROWSER = '1'
 $out = New-Item -Type Directory -Path ('artifacts\challenge-' + (Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
 $csv = Join-Path $out.FullName 'scores.csv'
 $rows = @()
 Write-Host "Match files: $out"
-for ($i = 0; $i -lt $Openings; $i++) {
-    $seed = $FirstSeed + $i
+# In a normal run rotate opponents, in a paired test rotate ABC strategies.
+$schedule = if ($Stability) {
+    foreach ($set in @(
+        @{ rival='kite'; seeds=501..512 }, @{ rival='orca'; seeds=601..604 },
+        @{ rival='rush'; seeds=701..704 }, @{ rival='nearest'; seeds=801..804 },
+        @{ rival='spar'; seeds=901..904 }
+    )) {
+        foreach ($seed in $set.seeds) { [pscustomobject]@{ seed=$seed; rival=$set.rival } }
+    }
+} else {
+    for ($i = 0; $i -lt $Openings; $i++) {
+        [pscustomobject]@{ seed=($FirstSeed + $i); rival='kite' }
+    }
+}
+$paired = $KiteCheck -or $Stability
+$i = 0
+foreach ($match in $schedule) {
+    $seed = $match.seed
     $base = $null
-    # Rotate the order of the two contestants, with two consecutive legs each.
-    $variants = if ($KiteCheck) { 'nearest','focus' } else { 'orca','kite' }
-    if ($i % 2) { [array]::Reverse($variants) }
+    $variants = if ($Stability) { 'nearest','weave' } elseif ($KiteCheck) { 'nearest','focus' } else { 'orca','kite' }
+    if ($i++ % 2) { [array]::Reverse($variants) }
     foreach ($variant in $variants) {
-        $opp = if ($KiteCheck) { 'kite' } else { $variant }
-        $strategy = if ($KiteCheck) { $variant } else { $Mode }
+        $opp = if ($paired) { $match.rival } else { $variant }
+        $strategy = if ($paired) { $variant } else { $Mode }
         foreach ($side in @('normal','swap')) {
             $swap = $side -eq 'swap'
             $options = @($strategy,$opp,$seed)
@@ -48,11 +66,12 @@ for ($i = 0; $i -lt $Openings; $i++) {
         }
     }
 }
-$group = if ($KiteCheck) { 'mode' } else { 'opponent' }
+$group = if ($Stability) { 'opponent','mode' } elseif ($paired) { 'mode' } else { 'opponent' }
 $rows | Group-Object $group | ForEach-Object {
     [pscustomobject]@{
         Variant=$_.Name; Games=$_.Count
         ABCWins=@($_.Group | Where-Object { $_.ABC -gt $_.Rival }).Count
+        BigLosses=@($_.Group | Where-Object { ($_.Rival - $_.ABC) -ge 300 }).Count
         Ties=@($_.Group | Where-Object { $_.ABC -eq $_.Rival }).Count
         ABCScore=($_.Group | Measure-Object ABC -Sum).Sum
         RivalScore=($_.Group | Measure-Object Rival -Sum).Sum

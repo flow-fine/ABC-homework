@@ -1,5 +1,7 @@
 # ABC · Robocode Tank Royale 3V3
 
+**当前默认：就近选敌 + 错峰变向（weave）。** [同开局新旧版对照战报](docs/错峰变向.md) · [112 场逐场记录](docs/错峰变向.csv) · [新版对风筝回放](docs/错峰变向胜局.html)。旧版可用 nearest 单独运行。已有项目请先运行 **Build.cmd** 重新编译。
+
 **先看比赛**：下载后双击 [第一场回放.html](docs/第一场回放.html)。用 Edge 或 Chrome 打开，青色是 ABC，橙色是本地陪练。空格暂停，方向键逐回合查看。单独转发这个 HTML 也能看，无需安装开发环境。
 
 **自己打一场**：Windows 10/11 x64，先完整解压项目，在项目根目录双击 **Start.cmd**。第一次从 GitHub 获取源码时需联网下载 .NET 8 SDK、Java 17、官方服务器与 NuGet 包，之后的本地练习只连接本机。等命令窗口生成成绩后，浏览器自动打开本场回放。比赛先由官方裁判跑完，再播放记录。每次运行都会覆盖 artifacts/replay.html 和 artifacts/last.json，想保留就先另存。
@@ -22,9 +24,11 @@ cd ABC-homework
 
 ## 怎么练
 
-直接双击默认用就近攻击对阵基础巡航陪练，随机生成开局。想比较打法，在项目文件夹的地址栏输入 cmd，回车后任选一行：
+直接双击默认用错峰变向对阵基础巡航陪练，随机生成开局。想比较打法，在项目文件夹的地址栏输入 cmd，回车后任选一行：
 
 ~~~bat
+Start.cmd weave kite 501
+Start.cmd nearest kite 501
 Start.cmd nearest spar 42
 Start.cmd nearest rush 105
 Start.cmd focus rush 105
@@ -34,7 +38,9 @@ Start.cmd nearest orca 301 --swap
 Start.cmd nearest kite 301
 ~~~
 
-第一个参数是我方选敌方式：nearest 就近，focus 协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。另有 orca 虎鲸和 kite 风筝。第三个数字控制六车初始位置与朝向。加 --swap 在相同开局下互换两队的位置和朝向。同一开局不保证战斗过程和比分完全相同。
+第一个参数是我方策略：weave 就近选敌并错峰变向，nearest 原版就近攻击，focus 原版协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。另有 orca 虎鲸和 kite 风筝。第三个数字控制六车初始位置与朝向。加 --swap 在相同开局下互换两队的位置和朝向。同一开局不保证战斗过程和比分完全相同。
+
+在项目根目录运行 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\challenge.ps1 -Stability` 可复跑 112 场对照，逐场数据和回放保存在 artifacts 的新目录里。无参数运行脚本仍使用旧版 nearest，以复现原擂台赛。
 
 ## 版本与交付
 

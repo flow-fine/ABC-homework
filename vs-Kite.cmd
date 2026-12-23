@@ -1,3 +1,3 @@
 @echo off
-call "%~dp0Start.cmd" nearest kite
+call "%~dp0Start.cmd" weave kite
 exit /b %errorlevel%

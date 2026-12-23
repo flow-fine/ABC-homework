@@ -17,6 +17,7 @@ public sealed class Pilot : Bot
     private readonly int seat;
     private const double Rad = PI / 180;
     private int orbit, targetId, lastFlip;
+    private int nextFlip, cycle;
     private Track? latest;
 
     private Pilot(string name, string mode, InitialPosition? position)
@@ -30,7 +31,7 @@ public sealed class Pilot : Bot
     public static void Main(string[] args)
     {
         var name = args.ElementAtOrDefault(0) ?? "ABC-A";
-        var mode = args.ElementAtOrDefault(1) ?? "nearest";
+        var mode = args.ElementAtOrDefault(1) ?? "weave";
         var start = Environment.GetEnvironmentVariable("ABC_PRACTICE_POSITION");
         new Pilot(name, mode, start == null ? null : InitialPosition.FromString(start)).Start();
     }
@@ -38,6 +39,7 @@ public sealed class Pilot : Bot
     public override void Run()
     {
         targets.Clear(); friends.Clear(); dead.Clear(); latest = null;
+        nextFlip = 12 + 5 * seat; cycle = 0;
         targetId = -1; lastFlip = 0; orbit = seat == 1 ? -1 : 1;
         AdjustRadarForGunTurn = AdjustRadarForBodyTurn = AdjustGunForBodyTurn = true;
         SetFireAssist(false);
@@ -159,7 +161,19 @@ public sealed class Pilot : Bot
     {
         double angle = t == null ? DirectionTo(ArenaWidth / 2.0, ArenaHeight / 2.0) : DirectionTo(t.X, t.Y);
         double distance = t == null ? 400 : DistanceTo(t.X, t.Y);
-        if (TurnNumber - lastFlip > 43 + seat * 9 && tactic != "spar") { orbit *= -1; lastFlip = TurnNumber; }
+        // Spread the first reversals across seats. At close range, shorten the
+        // straight run; at long range, give the bot time to regain speed.
+        if (tactic == "weave")
+        {
+            if (TurnNumber >= nextFlip)
+            {
+                orbit = -orbit;
+                int phase = (++cycle * 7 + seat * 5) % 11;
+                int rangeDelay = (int)Clamp((distance - 160) / 45, 0, 6);
+                nextFlip = TurnNumber + 16 + phase + rangeDelay;
+            }
+        }
+        else if (TurnNumber - lastFlip > 43 + seat * 9 && tactic != "spar") { orbit *= -1; lastFlip = TurnNumber; }
         if (t != null) angle += orbit * (tactic switch {
             "spar" => 72, "rush" => distance > 160 ? 22 : 81,
             _ => Clamp(90 + (255 - distance) * .15, 42, 127)

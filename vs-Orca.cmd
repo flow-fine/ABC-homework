@@ -1,3 +1,3 @@
 @echo off
-call "%~dp0Start.cmd" nearest orca
+call "%~dp0Start.cmd" weave orca
 exit /b %errorlevel%

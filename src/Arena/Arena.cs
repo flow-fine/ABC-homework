@@ -147,8 +147,8 @@ static partial class Arena
         {
             using var guard = File.Open(Path.Combine(dir,"arena.lock"),FileMode.OpenOrCreate,FileAccess.Write,FileShare.None);
             File.WriteAllText(pathLog, "");
-            string mode=args.ElementAtOrDefault(0) ?? "nearest", spar=args.ElementAtOrDefault(1) ?? "spar";
-            if (mode is not ("nearest" or "focus") || spar is not ("spar" or "rush" or "nearest" or "orca" or "kite")) throw new ArgumentException("Unexpected strategy");
+            string mode=args.ElementAtOrDefault(0) ?? "weave", spar=args.ElementAtOrDefault(1) ?? "spar";
+            if (mode is not ("nearest" or "focus" or "weave") || spar is not ("spar" or "rush" or "nearest" or "orca" or "kite")) throw new ArgumentException("Unexpected strategy");
             int seed=args.Length>2?int.Parse(args[2]):Random.Shared.Next(1,99999);
             if (args.Skip(3).Any(a => a is not ("--swap" or "--batch"))) throw new ArgumentException("Unexpected match option");
             bool swap = args.Contains("--swap");

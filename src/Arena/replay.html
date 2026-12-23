@@ -21,7 +21,7 @@ el('seek').max=end;
 el('score').innerHTML='<span style="color:'+colors[0]+'">'+s.us+'</span> : <span style="color:'+colors[1]+'">'+s.other+'</span>';
 el('status').textContent='最终得分 · '+(s.us>s.other?'ABC 领先':s.us<s.other?rival+'领先':'同分');
 el('label').textContent='ABC（青） 对阵 '+rival+'（橙）';
-const styleName={weave:'错峰变向',focus:'协同集火',nearest:'就近攻击',spar:'基础巡航',rush:'突击追击',orca:'虎鲸',kite:'风筝'};
+const styleName={balance:'按需控火',limit:'控火稳分',bank:'稳分机动',weave:'错峰变向',focus:'协同集火',nearest:'就近攻击',spar:'基础巡航',rush:'突击追击',orca:'虎鲸',kite:'风筝'};
 el('modes').textContent='我方：'+styleName[s.mode]+'　对手：'+styleName[s.spar];
 el('memory').textContent='我方单车最高工作集 '+Math.max(...s.peaks.slice(0,3)).toFixed(1)+' MiB';
 for(let i=0;i<6;i++){

@@ -12,6 +12,12 @@ public sealed record Radio(Track Friend, Track? Enemy);
 public sealed class Pilot : Bot
 {
     private readonly Dictionary<int, Track> targets = new(), friends = new();
+    private readonly Dictionary<int, Queue<Track>> history = new();
+    private readonly double[] leadScores = new double[3];
+    // If shorter leads have been consistently more accurate, keep more distance.
+    private bool ShortLead => Max(leadScores[1], leadScores[2]) > leadScores[0] + 1;
+    private bool ControlPower => tactic == "limit" || (tactic == "balance" && ShortLead);
+    private bool AdaptiveAim => tactic == "bank" || ControlPower;
     private readonly HashSet<int> dead = new();
     private readonly string tactic;
     private readonly int seat;
@@ -31,13 +37,15 @@ public sealed class Pilot : Bot
     public static void Main(string[] args)
     {
         var name = args.ElementAtOrDefault(0) ?? "ABC-A";
-        var mode = args.ElementAtOrDefault(1) ?? "weave";
+        var mode = args.ElementAtOrDefault(1) ?? "balance";
         var start = Environment.GetEnvironmentVariable("ABC_PRACTICE_POSITION");
         new Pilot(name, mode, start == null ? null : InitialPosition.FromString(start)).Start();
     }
 
     public override void Run()
     {
+        history.Clear(); Array.Clear(leadScores);
+        leadScores[0] = 3; // Prefer linear aim until this round provides enough evidence.
         targets.Clear(); friends.Clear(); dead.Clear(); latest = null;
         nextFlip = 12 + 5 * seat; cycle = 0;
         targetId = -1; lastFlip = 0; orbit = seat == 1 ? -1 : 1;
@@ -86,12 +94,46 @@ public sealed class Pilot : Bot
 
     private void Remember(Dictionary<int, Track> map, Track t)
     {
-        if (!dead.Contains(t.Id) && (!map.TryGetValue(t.Id, out var old) || t.Turn >= old.Turn)) map[t.Id] = t;
+        if (dead.Contains(t.Id) || (map.TryGetValue(t.Id, out var old) && t.Turn < old.Turn)) return;
+        if (tactic is ("bank" or "limit" or "balance") && map == targets && old?.Turn != t.Turn) Learn(t);
+        map[t.Id] = t;
+    }
+
+    // Compare full, half and zero lead against fresh observations from this round.
+    // Pool evidence across enemies; each bot keeps its own short history.
+    private void Learn(Track t)
+    {
+        if (!history.TryGetValue(t.Id, out var path)) history[t.Id] = path = new();
+        path.Enqueue(t);
+        while (path.Peek().Turn < t.Turn - 30) path.Dequeue();
+        foreach (var prev in path)
+        {
+            int age = t.Turn - prev.Turn;
+            if (age < 14) break;
+            if (age > 25 || Abs(prev.Speed) < 3) continue;
+            double ux = Cos(prev.Heading * Rad), uy = Sin(prev.Heading * Rad);
+            for (int i = 0; i < leadScores.Length; i++)
+            {
+                double travel = prev.Speed * age * (1 - .5 * i);
+                double miss = Length(Clamp(prev.X + travel * ux, 18, ArenaWidth - 18) - t.X,
+                                     Clamp(prev.Y + travel * uy, 18, ArenaHeight - 18) - t.Y);
+                leadScores[i] = leadScores[i] * .985 + 1 / (1 + miss * miss / 1600);
+            }
+            break;
+        }
+    }
+
+    private double LeadScale(double turns)
+    {
+        int best = 0;
+        for (int i = 1; i < leadScores.Length; i++)
+            if (leadScores[i] > leadScores[best] + 1) best = i;
+        return 1 - .5 * best * Clamp((turns - 8) / 12, 0, 1);
     }
 
     public override void OnBotDeath(BotDeathEvent e)
     {
-        dead.Add(e.VictimId); friends.Remove(e.VictimId); targets.Remove(e.VictimId);
+        history.Remove(e.VictimId); dead.Add(e.VictimId); friends.Remove(e.VictimId); targets.Remove(e.VictimId);
     }
 
     private Track? SelectEnemy()
@@ -116,6 +158,9 @@ public sealed class Pilot : Bot
                 }
                 cost = .22 * distance + .78 * sum / count + 2.6 * t.Energy + age * 3 - (targetId == t.Id ? 32 : 0);
             }
+            // Ignore distant or stale finish opportunities rather than chasing across the map.
+            if (AdaptiveAim && age <= 8 && distance < 430)
+                cost -= Clamp((32 - t.Energy) * 5, 0, 135) * Clamp((430 - distance) / 150, 0, 1);
             if (cost < best) { best = cost; pick = t; }
         }
         return pick;
@@ -126,11 +171,15 @@ public sealed class Pilot : Bot
     {
         double range = DistanceTo(t.X, t.Y);
         double power = Min(range < 200 ? 3 : range < 430 ? 2.3 : 1.5, Max(.2, Energy / 6));
+        if (ControlPower && range >= 285) power = Min(power, range < 360 ? 1.45 : .85);
+        // Cap power on a nearly empty target, leaving a small damage margin.
+        if (AdaptiveAim) power = Min(power, Max(.45, (t.Energy + 3) / 6));
         double px = t.X, py = t.Y;
         // Predict intercept time with constant heading, bounded by the arena.
         for (int i = 0; !direct && i < 4; i++)
         {
             double lead = TurnNumber - t.Turn + DistanceTo(px, py) / CalcBulletSpeed(power);
+            if (AdaptiveAim) lead *= LeadScale(lead);
             px = Clamp(t.X + t.Speed * Cos(t.Heading * Rad) * lead, 18, ArenaWidth - 18);
             py = Clamp(t.Y + t.Speed * Sin(t.Heading * Rad) * lead, 18, ArenaHeight - 18);
         }
@@ -163,19 +212,21 @@ public sealed class Pilot : Bot
         double distance = t == null ? 400 : DistanceTo(t.X, t.Y);
         // Spread the first reversals across seats. At close range, shorten the
         // straight run; at long range, give the bot time to regain speed.
-        if (tactic == "weave")
+        if (tactic is "weave" or "bank" or "limit" or "balance")
         {
             if (TurnNumber >= nextFlip)
             {
                 orbit = -orbit;
                 int phase = (++cycle * 7 + seat * 5) % 11;
                 int rangeDelay = (int)Clamp((distance - 160) / 45, 0, 6);
-                nextFlip = TurnNumber + 16 + phase + rangeDelay;
+                int interval = tactic == "bank" && ShortLead ? 11 + phase / 2 : 16 + phase;
+                nextFlip = TurnNumber + interval + rangeDelay;
             }
         }
         else if (TurnNumber - lastFlip > 43 + seat * 9 && tactic != "spar") { orbit *= -1; lastFlip = TurnNumber; }
         if (t != null) angle += orbit * (tactic switch {
             "spar" => 72, "rush" => distance > 160 ? 22 : 81,
+            "bank" when ShortLead => Clamp(90 + (365 - distance) * .18, 42, 127),
             _ => Clamp(90 + (255 - distance) * .15, 42, 127)
         });
         double dx = Cos(angle * Rad), dy = Sin(angle * Rad);

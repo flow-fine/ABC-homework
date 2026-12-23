@@ -1,3 +1,3 @@
 @echo off
-call "%~dp0Start.cmd" weave orca
+call "%~dp0Start.cmd" balance orca
 exit /b %errorlevel%

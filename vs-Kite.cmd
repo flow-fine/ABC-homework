@@ -1,3 +1,3 @@
 @echo off
-call "%~dp0Start.cmd" weave kite
+call "%~dp0Start.cmd" balance kite
 exit /b %errorlevel%

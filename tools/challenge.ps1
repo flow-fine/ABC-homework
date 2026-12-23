@@ -1,8 +1,10 @@
 # Build.cmd first. The full default set has eight openings x two sides x two opponents.
-param([ValidateRange(1,100)][int]$Openings = 8, [ValidateSet('nearest','focus','weave')][string]$Mode = 'nearest', [int]$FirstSeed = 301, [switch]$KiteCheck, [switch]$Stability)
+param([ValidateRange(1,100)][int]$Openings = 8, [ValidateSet('nearest','focus','weave','bank','limit','balance')][string]$Mode = 'nearest', [int]$FirstSeed = 301, [switch]$KiteCheck, [switch]$Stability, [switch]$ScoreCheck, [switch]$SetA)
 $ErrorActionPreference = 'Stop'
-if ($Stability -and ($KiteCheck -or $PSBoundParameters.ContainsKey('Mode') -or $PSBoundParameters.ContainsKey('FirstSeed') -or $PSBoundParameters.ContainsKey('Openings'))) {
-    throw 'Use -Stability alone; it has a fixed schedule.'
+if ($SetA -and !$ScoreCheck) { throw 'Use -SetA with -ScoreCheck.' }
+$custom = $PSBoundParameters.ContainsKey('Mode') -or $PSBoundParameters.ContainsKey('FirstSeed') -or $PSBoundParameters.ContainsKey('Openings')
+if (($Stability -or $ScoreCheck) -and (($Stability -and $ScoreCheck) -or $KiteCheck -or $custom)) {
+    throw 'Select one fixed schedule (-Stability or -ScoreCheck) without custom match options.'
 }
 Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 $env:ABC_NO_BROWSER = '1'
@@ -11,7 +13,18 @@ $csv = Join-Path $out.FullName 'scores.csv'
 $rows = @()
 Write-Host "Match files: $out"
 # In a normal run rotate opponents, in a paired test rotate ABC strategies.
-$schedule = if ($Stability) {
+$schedule = if ($ScoreCheck) {
+    foreach ($set in @(
+        @{ rival='kite'; seeds=3101..3116 }, @{ rival='weave'; seeds=3201..3212 },
+        @{ rival='orca'; seeds=3301..3304 }, @{ rival='rush'; seeds=3401..3404 },
+        @{ rival='nearest'; seeds=3501..3504 }, @{ rival='spar'; seeds=3601..3604 }
+    )) {
+        foreach ($seed in $set.seeds) {
+            $opening = if ($SetA) { $seed - 1000 } else { $seed }
+            [pscustomobject]@{ seed=$opening; rival=$set.rival }
+        }
+    }
+} elseif ($Stability) {
     foreach ($set in @(
         @{ rival='kite'; seeds=501..512 }, @{ rival='orca'; seeds=601..604 },
         @{ rival='rush'; seeds=701..704 }, @{ rival='nearest'; seeds=801..804 },
@@ -24,12 +37,15 @@ $schedule = if ($Stability) {
         [pscustomobject]@{ seed=($FirstSeed + $i); rival='kite' }
     }
 }
-$paired = $KiteCheck -or $Stability
+$paired = $KiteCheck -or $Stability -or $ScoreCheck
 $i = 0
 foreach ($match in $schedule) {
     $seed = $match.seed
     $base = $null
-    $variants = if ($Stability) { 'nearest','weave' } elseif ($KiteCheck) { 'nearest','focus' } else { 'orca','kite' }
+    $variants = if ($ScoreCheck) { 'weave','bank','limit','balance' }
+        elseif ($Stability) { 'nearest','weave' }
+        elseif ($KiteCheck) { 'nearest','focus' }
+        else { 'orca','kite' }
     if ($i++ % 2) { [array]::Reverse($variants) }
     foreach ($variant in $variants) {
         $opp = if ($paired) { $match.rival } else { $variant }
@@ -42,7 +58,7 @@ foreach ($match in $schedule) {
             if ($LASTEXITCODE -ne 0) { throw "Match failed: $options" }
             $r = Get-Content -LiteralPath 'artifacts\last.json' -Raw -Encoding UTF8 | ConvertFrom-Json
             if ($r.seed -ne $seed -or $r.mode -ne $strategy -or $r.spar -ne $opp -or $r.swap -ne $swap -or $r.peaks.Count -ne 6) { throw 'Unexpected match' }
-            # Normalize the two trios before comparing all four matches at this seed.
+            # Normalize the two trios before comparing all variants and sides at this seed.
             $poses = $r.positions
             if ($swap) { $poses = $poses[3,4,5,0,1,2] }
             $key = ConvertTo-Json -InputObject $poses -Depth 4 -Compress
@@ -66,15 +82,20 @@ foreach ($match in $schedule) {
         }
     }
 }
-$group = if ($Stability) { 'opponent','mode' } elseif ($paired) { 'mode' } else { 'opponent' }
-$rows | Group-Object $group | ForEach-Object {
+$group = if ($Stability -or $ScoreCheck) { 'opponent','mode' } elseif ($paired) { 'mode' } else { 'opponent' }
+$groups = @($rows | Group-Object $group)
+if ($ScoreCheck) { $groups += @($rows | Group-Object mode) }
+$groups | ForEach-Object {
+    $tail = $_.Group | Sort-Object ABC | Select-Object -First ([math]::Ceiling($_.Count / 5))
     [pscustomobject]@{
         Variant=$_.Name; Games=$_.Count
         ABCWins=@($_.Group | Where-Object { $_.ABC -gt $_.Rival }).Count
+        Low20=[math]::Round(($tail | Measure-Object ABC -Average).Average, 1, [MidpointRounding]::AwayFromZero)
+        Under300=@($_.Group | Where-Object { $_.ABC -lt 300 }).Count
         BigLosses=@($_.Group | Where-Object { ($_.Rival - $_.ABC) -ge 300 }).Count
         Ties=@($_.Group | Where-Object { $_.ABC -eq $_.Rival }).Count
         ABCScore=($_.Group | Measure-Object ABC -Sum).Sum
         RivalScore=($_.Group | Measure-Object Rival -Sum).Sum
     }
-} | Format-Table
+} | Format-Table -AutoSize | Out-String -Width 180
 Write-Host "Results: $csv"

@@ -1,6 +1,6 @@
 # ABC · Robocode Tank Royale 3V3
 
-**当前默认：就近选敌 + 错峰变向（weave）。** [同开局新旧版对照战报](docs/错峰变向.md) · [112 场逐场记录](docs/错峰变向.csv) · [新版对风筝回放](docs/错峰变向胜局.html)。旧版可用 nearest 单独运行。已有项目请先运行 **Build.cmd** 重新编译。
+**当前默认：按需控火（balance）。** [稳分对照战报](docs/稳分对照.md) · [逐场数据](docs/稳分对照.csv) · [原开局复测](docs/稳分复测.html) · [新版最低分回放](docs/稳分低分局.html)。已有项目请先运行 **Build.cmd** 重新编译。
 
 **先看比赛**：下载后双击 [第一场回放.html](docs/第一场回放.html)。用 Edge 或 Chrome 打开，青色是 ABC，橙色是本地陪练。空格暂停，方向键逐回合查看。单独转发这个 HTML 也能看，无需安装开发环境。
 
@@ -24,9 +24,11 @@ cd ABC-homework
 
 ## 怎么练
 
-直接双击默认用错峰变向对阵基础巡航陪练，随机生成开局。想比较打法，在项目文件夹的地址栏输入 cmd，回车后任选一行：
+直接双击默认用按需控火对阵基础巡航陪练，随机生成开局。想比较打法，在项目文件夹的地址栏输入 cmd，回车后任选一行：
 
 ~~~bat
+Start.cmd balance kite 512
+Start.cmd limit weave 3201 --swap
 Start.cmd weave kite 501
 Start.cmd nearest kite 501
 Start.cmd nearest spar 42
@@ -38,9 +40,11 @@ Start.cmd nearest orca 301 --swap
 Start.cmd nearest kite 301
 ~~~
 
-第一个参数是我方策略：weave 就近选敌并错峰变向，nearest 原版就近攻击，focus 原版协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。另有 orca 虎鲸和 kite 风筝。第三个数字控制六车初始位置与朝向。加 --swap 在相同开局下互换两队的位置和朝向。同一开局不保证战斗过程和比分完全相同。
+第一个参数是我方策略：balance 根据移动预判误差在错峰变向和控火稳分间选择，bank 按扫描轨迹调整瞄准和走位、就近补刀，limit 采用同样的瞄准与补刀但降低远射火力并保留旧走位，weave 就近选敌并错峰变向，nearest 原版就近攻击，focus 原版协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。另有 orca 虎鲸、kite 风筝和 weave 旧版 ABC。第三个数字控制六车初始位置与朝向。加 --swap 在相同开局下互换两队的位置和朝向。同一开局不保证战斗过程和比分完全相同。
 
-在项目根目录运行 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\challenge.ps1 -Stability` 可复跑 112 场对照，逐场数据和回放保存在 artifacts 的新目录里。无参数运行脚本仍使用旧版 nearest，以复现原擂台赛。
+稳分对照：先运行 Build.cmd，然后用 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\challenge.ps1 -ScoreCheck` 复跑 B 组 352 场；末尾追加 `-SetA` 改为 A 组 352 场。分组统计会列出 ABC 总分、最低两成场次的平均得分、低于 300 分及落后至少 300 分的次数。
+
+[上版错峰变向战报](docs/错峰变向.md)。在项目根目录运行 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\challenge.ps1 -Stability` 可复跑 112 场对照，逐场数据和回放保存在 artifacts 的新目录里。无参数运行脚本仍使用旧版 nearest，以复现原擂台赛。
 
 ## 版本与交付
 

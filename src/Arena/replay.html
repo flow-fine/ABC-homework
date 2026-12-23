@@ -5,7 +5,7 @@
 @media(min-width:900px){main{max-width:min(1160px,calc(129vh + 120px))}section{grid-template-columns:minmax(0,1fr) minmax(240px,26%)}aside{font-size:14px}}@media(max-width:890px){main{padding:14px}section{grid-template-columns:1fr;gap:8px}aside{display:grid;grid-template-columns:1fr 1fr;column-gap:15px}.score,.note{grid-column:1/-1}.team{margin:6px 0}.score{margin:8px 0;padding:10px}.big{font-size:24px}header small{display:none}#clock{font-size:12px}button,select{padding:7px}nav{gap:6px}}
 </style>
 <main><header><h1><strong>ABC</strong>　3V3 战术回放</h1><small>Robocode Tank Royale 1.6.0　 /　800 × 600</small></header>
-<section><div><canvas id="board" width="1600" height="1200" aria-label="上方为北，青色为我方，橙色为陪练"></canvas>
+<section><div><canvas id="board" width="1600" height="1200" aria-label="上方为北，青色为我方，橙色为对手"></canvas>
 <input id="seek" type="range" min="0" value="0" aria-label="比赛进度"><nav><button id="play">播放</button><button id="reset">重看</button><select id="rate" aria-label="倍速"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select><span id="clock"></span></nav></div>
 <aside><div class="score"><div class="row"><span id="status">比赛回放</span><small id="seed"></small></div><div id="score" class="big"></div><small id="label"></small></div>
 <div id="us" class="team"></div><div id="them" class="team away"></div><div class="note"><p id="modes"></p><p id="memory"></p><p>空格暂停或播放，方向键逐回合查看。拖动进度条可跳到任意时刻。</p><p>画面根据本机官方裁判的观战数据绘制，比分为本场最终总分。</p></div></aside></section></main>
@@ -14,17 +14,19 @@
 const {summary:s,frames}=/*DATA*/;
 const el=id=>document.getElementById(id), g=el('board').getContext('2d'), colors=['#45e3ca','#ffa568'], names=['A','B','C','A','B','C'],end=frames.length-1;
 let f=0,playing=false,last=0,carry=0;
-el('seed').textContent='开局 '+s.seed;
+const rival={orca:'虎鲸',kite:'风筝'}[s.spar] || '陪练';
+const tag={orca:'Orca',kite:'Kite'}[s.spar] || 'Rival';
+el('seed').textContent='开局 '+s.seed+(s.swap?' · 换边':'');
 el('seek').max=end;
 el('score').innerHTML='<span style="color:'+colors[0]+'">'+s.us+'</span> : <span style="color:'+colors[1]+'">'+s.other+'</span>';
-el('status').textContent='最终得分 · '+(s.us>s.other?'ABC 领先':s.us<s.other?'陪练领先':'同分');
-el('label').textContent='ABC（青） 对阵 Rival（橙）';
-const styleName={focus:'协同集火',nearest:'就近攻击',spar:'基础巡航',rush:'突击追击'};
-el('modes').textContent='我方：'+styleName[s.mode]+'　陪练：'+styleName[s.spar];
+el('status').textContent='最终得分 · '+(s.us>s.other?'ABC 领先':s.us<s.other?rival+'领先':'同分');
+el('label').textContent='ABC（青） 对阵 '+rival+'（橙）';
+const styleName={focus:'协同集火',nearest:'就近攻击',spar:'基础巡航',rush:'突击追击',orca:'虎鲸',kite:'风筝'};
+el('modes').textContent='我方：'+styleName[s.mode]+'　对手：'+styleName[s.spar];
 el('memory').textContent='我方单车最高工作集 '+Math.max(...s.peaks.slice(0,3)).toFixed(1)+' MiB';
 for(let i=0;i<6;i++){
- const side=el(i<3?'us':'them');if(i%3===0)side.innerHTML='<div class="row"><b>'+(i?'RIVAL　陪练':'ABC　我方')+'</b><span id="alive'+i+'"></span></div>';
- side.insertAdjacentHTML('beforeend','<div class="line"><span>'+(i<3?'ABC-':'Rival-')+names[i]+'</span><i><em id="bar'+i+'"></em></i><b id="val'+i+'"></b></div>');
+ const side=el(i<3?'us':'them');if(i%3===0)side.innerHTML='<div class="row"><b>'+(i?tag+'　'+rival:'ABC　我方')+'</b><span id="alive'+i+'"></span></div>';
+ side.insertAdjacentHTML('beforeend','<div class="line"><span>'+(i<3?'ABC-':tag+'-')+names[i]+'</span><i><em id="bar'+i+'"></em></i><b id="val'+i+'"></b></div>');
 }
 function draw(){const state=frames[f];g.setTransform(2,0,0,2,0,0);g.fillStyle='#112333';g.fillRect(0,0,800,600);
  for(let i=0;i<=800;i+=25){g.strokeStyle=i%100===0?'#243c4d':'#1a3142';g.lineWidth=.8;g.beginPath();g.moveTo(i,0);g.lineTo(i,600);g.moveTo(0,i);g.lineTo(800,i);g.stroke()}

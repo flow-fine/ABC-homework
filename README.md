@@ -14,6 +14,12 @@ cd ABC-homework
 
 已有 Git 副本，在主分支执行 git pull --ff-only。参与开发前接受邀请，更新后从 main 开自己的功能分支。
 
+## 和 AI 队伍打
+
+双击 **vs-Orca.cmd** 挑战虎鲸，或 **vs-Kite.cmd** 挑战风筝。两支队伍由不同的子代理分别编写，比赛时在本机运行 C# 程序，不需要调用在线模型。青色始终是 ABC。已有旧版的同学先运行 **Build.cmd**。
+
+[32 场换边赛战报](docs/AI擂台赛.md) · [逐场数据](docs/AI擂台赛.csv) · [对阵虎鲸回放](docs/对阵虎鲸.html) · [对阵风筝回放](docs/对阵风筝.html)
+
 ## 怎么练
 
 直接双击默认用就近攻击对阵基础巡航陪练，随机生成开局。想比较打法，在项目文件夹的地址栏输入 cmd，回车后任选一行：
@@ -23,14 +29,18 @@ Start.cmd nearest spar 42
 Start.cmd nearest rush 105
 Start.cmd focus rush 105
 Start.cmd nearest nearest 211
+Start.cmd nearest orca 301
+Start.cmd nearest orca 301 --swap
+Start.cmd nearest kite 301
 ~~~
 
-第一个参数是我方选敌方式：nearest 就近，focus 协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。第三个数字控制六车初始位置与朝向。同一开局不保证战斗过程和比分完全相同。
+第一个参数是我方选敌方式：nearest 就近，focus 协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。另有 orca 虎鲸和 kite 风筝。第三个数字控制六车初始位置与朝向。加 --swap 在相同开局下互换两队的位置和朝向。同一开局不保证战斗过程和比分完全相同。
 
 ## 版本与交付
 
 - [课程五问五答](docs/Robocode-3V3坦克赛-五问五答.pdf) · [实验方法及结论](docs/实验记录.md) · [逐场数据](docs/对照赛.csv)
 - src/Pilot：C#、.NET 8、官方 Bot API 1.6.0。A/B/C 是三个独立进程，靠官方队伍频道互报位置与发现的敌人。共享逻辑，各自独立决策。集火模式按距离、队友可达性、敌人能量、情报时效和当前目标加权选择，不保证三车永远同一目标。
+- src/Rivals：独立的本地陪练项目，不加入 ABC 参赛包。tools/challenge.ps1 可自动打完换边赛。
 - src/Arena：启动官方 Tank Royale Server 1.6.0，连接裁判和观战接口，检查 3+3 阵容、出生位置和两行团队计分，输出对局记录。观战数据只用于统计和回放，不发送给 Bot。
 - bots：在本地构建完成后，向官方 GUI 添加项目的 bots 目录，选择 **ABC 整队** 启动，不要再单独加入 A/B/C。比赛机器需保留 bots、artifacts/Pilot 以及 tmp/runtime（或 tmp/sdk）相对位置。不要只交三个 JSON，也不要用练习脚本作为正式参赛入口。最终目录格式及评测参数以老师要求为准。
 - tools/compare.ps1：自动重复 32 场对照并保存结果。tools/build.ps1：下载并校验工具链，按 NuGet 锁文件发布；运行期不还原依赖。

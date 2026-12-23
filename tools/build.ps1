@@ -11,12 +11,25 @@ $env:DOTNET_ROOT = Join-Path $cache 'sdk'
 if (!$env:APPDATA) { $env:APPDATA = [Environment]::GetFolderPath('ApplicationData') }
 if (!$env:LOCALAPPDATA) { $env:LOCALAPPDATA = [Environment]::GetFolderPath('LocalApplicationData') }
 if (!$env:ProgramData) { $env:ProgramData = 'C:\ProgramData' }
+function FileDigest($path, $algorithm) {
+    # Keep archive verification available in minimal Windows PowerShell environments.
+    $hash = switch ($algorithm) {
+        'SHA256' { [Security.Cryptography.SHA256]::Create() }
+        'SHA512' { [Security.Cryptography.SHA512]::Create() }
+        default { throw "Unsupported checksum: $algorithm" }
+    }
+    try {
+        $file = [IO.File]::OpenRead($path)
+        try { return [BitConverter]::ToString($hash.ComputeHash($file)).Replace('-', '') }
+        finally { $file.Dispose() }
+    } finally { $hash.Dispose() }
+}
 function Fetch($url, $dest, $sha, $algorithm) {
-    if ((Test-Path -LiteralPath $dest) -and (Get-FileHash -LiteralPath $dest -Algorithm $algorithm).Hash -eq $sha) { return }
+    if ((Test-Path -LiteralPath $dest) -and (FileDigest $dest $algorithm) -eq $sha) { return }
     Write-Host ('Downloading ' + [IO.Path]::GetFileName($dest))
     & curl.exe -fL --retry 3 --connect-timeout 20 -o "$dest.partial" $url
     if ($LASTEXITCODE -ne 0) { throw "Download failed: $url" }
-    if ((Get-FileHash -LiteralPath "$dest.partial" -Algorithm $algorithm).Hash -ne $sha) { throw "Hash mismatch: $url" }
+    if ((FileDigest "$dest.partial" $algorithm) -ne $sha) { throw "Hash mismatch: $url" }
     Copy-Item -LiteralPath "$dest.partial" -Destination $dest -Force
     Remove-Item -LiteralPath "$dest.partial"
 }
@@ -35,7 +48,7 @@ if (!(Test-Path "$cache\jre\*\bin\java.exe")) {
     Extract "$cache\jdk17.zip" "$cache\jre"
 }
 Fetch 'https://github.com/robocode-dev/tank-royale/releases/download/v1.6.0/robocode-tankroyale-server-1.6.0.jar' "$cache\server.jar" '715f5f409de93c1aa93d57e865795220b6f0070d3ca2dc835eb82e03a7e4283a' SHA256
-foreach ($name in @('Pilot','Arena')) {
+foreach ($name in @('Pilot','Arena','Rivals')) {
     & $dotnet restore "src/$name" --locked-mode --configfile NuGet.Config -p:NuGetAudit=false
     if ($LASTEXITCODE -ne 0) { throw "Restore failed: $name" }
     & $dotnet publish "src/$name" -c Release --no-restore -o "artifacts/$name" -p:UseSharedCompilation=false

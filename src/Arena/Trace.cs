@@ -42,7 +42,7 @@ static partial class Arena
                 frames.Add(new { bots,bullets });
             }
         }
-        public void Finish(JsonElement msg,string mode,string spar,int seed,bool replay)
+        public void Finish(JsonElement msg,string mode,string spar,int seed,bool replay,bool swap)
         {
             var rows=msg.GetProperty("results").EnumerateArray().ToArray();
             if(first.Count!=6 || rows.Length!=2 || rows.Any(r=>!r.GetProperty("isTeam").GetBoolean()))throw new IOException("Expected exactly two teams");
@@ -50,10 +50,10 @@ static partial class Arena
             int us=Score("ABC"), other=Score("Rival");
             var peaks=children.Skip(1).Select(p=>{p.Refresh();return Math.Round(p.PeakWorkingSet64/1048576.0,2);}).ToArray();
             if (peaks.Take(3).Any(p=>p>=200)) Console.Error.WriteLine("ABC working set reached 200 MiB");
-            var summary=new {seed,mode,spar,us,other,turns=Count,skips,radios,peaks,positions};
+            var summary=new {seed,mode,spar,swap,us,other,turns=Count,skips,radios,rivalSkips,rivalRadios,peaks,positions,results=rows};
             var result=JsonSerializer.Serialize(summary);
             if (!replay) Console.WriteLine(result);
-            else Console.WriteLine($"ABC {us} : {other} Rival | {Count} turns");
+            else Console.WriteLine($"ABC {us} : {other} {spar} | {Count} turns");
             File.WriteAllText(Path.Combine(dir,"last.json"),result);
             if(replay)
             {

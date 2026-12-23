@@ -17,7 +17,7 @@ static partial class Arena
     static readonly string dir = Path.GetFullPath("artifacts");
     static readonly string pathLog = Path.Combine(dir, "match.log");
     static readonly object logLock = new();
-    static int skips, radios;
+    static int skips, radios, rivalSkips, rivalRadios;
     static string Txt(JsonElement p, string prop) => p.GetProperty(prop).GetString()!;
     static void Log(string line)
     {
@@ -34,6 +34,8 @@ static partial class Arena
             if (e.Data is not { } text) return;
             if (text.Contains("ABC_SKIP") && name.StartsWith("ABC-")) Interlocked.Increment(ref skips);
             else if (text.Contains("ABC_RADIO") && name.StartsWith("ABC-")) Interlocked.Increment(ref radios);
+            else if (name.StartsWith("Rival-") && (text.Contains("RIVAL_SKIP") || text.Contains("ABC_SKIP"))) Interlocked.Increment(ref rivalSkips);
+            else if (name.StartsWith("Rival-") && (text.Contains("RIVAL_RADIO") || text.Contains("ABC_RADIO"))) Interlocked.Increment(ref rivalRadios);
             else if (!string.IsNullOrWhiteSpace(text)) Log(name+": "+text);
         }
         process.OutputDataReceived += Capture;
@@ -79,7 +81,8 @@ static partial class Arena
         for (int i = 0; i < 6; ++i)
         {
             var psi = new ProcessStartInfo(Environment.ProcessPath!);
-            psi.ArgumentList.Add(Path.Combine(dir, "Pilot", "Pilot.dll"));
+            var project = i >= 3 && opponent is ("orca" or "kite") ? "Rivals" : "Pilot";
+            psi.ArgumentList.Add(Path.Combine(dir, project, project + ".dll"));
             psi.ArgumentList.Add(Names[i]); psi.ArgumentList.Add(i<3 ? strategy : opponent);
             psi.Environment["SERVER_URL"] = uri.AbsoluteUri;
             psi.Environment["SERVER_SECRET"] = secret;
@@ -100,7 +103,7 @@ static partial class Arena
         isMaxNumberOfParticipantsLocked=false, isNumberOfRoundsLocked=false, isGunCoolingRateLocked=false,
         isMaxInactivityTurnsLocked=false, isTurnTimeoutLocked=false, isReadyTimeoutLocked=false
     };
-    static async Task Play(string mode, string spar, int seed, bool replay)
+    static async Task Play(string mode, string spar, int seed, bool replay, bool swap)
     {
         var url = await Server();
         using var obs = new Wire(quit.Token);
@@ -108,6 +111,8 @@ static partial class Arena
         await obs.Connect(url, "Observer", secret);
         await control.Connect(url, "Controller", secret);
         var starts = Positions(seed);
+        // Keep the same six poses; exchange whole trios, preserving the A/B/C seat order.
+        if (swap) starts = [.. starts[3..], .. starts[..3]];
         SpawnBots(url, mode, spar, starts);
         bool started=false;
         var trace = new Trace(starts);
@@ -128,7 +133,7 @@ static partial class Arena
             if (kind == "GameStartedEventForObserver") { trace.Roster(msg); Console.WriteLine("ABC 3 vs 3 Rival | 800 x 600"); }
             if (kind == "TickEventForObserver") trace.Tick(msg, replay);
             if (kind == "GameAbortedEvent") throw new IOException("Match aborted by server");
-            if (kind == "GameEndedEventForObserver") { trace.Finish(msg,mode,spar,seed,replay); return; }
+            if (kind == "GameEndedEventForObserver") { trace.Finish(msg,mode,spar,seed,replay,swap); return; }
         } while (!quit.IsCancellationRequested);
         throw new TimeoutException();
     }
@@ -143,10 +148,12 @@ static partial class Arena
             using var guard = File.Open(Path.Combine(dir,"arena.lock"),FileMode.OpenOrCreate,FileAccess.Write,FileShare.None);
             File.WriteAllText(pathLog, "");
             string mode=args.ElementAtOrDefault(0) ?? "nearest", spar=args.ElementAtOrDefault(1) ?? "spar";
-            if (mode is not ("nearest" or "focus") || spar is not ("spar" or "rush" or "nearest")) throw new ArgumentException("Unexpected strategy");
+            if (mode is not ("nearest" or "focus") || spar is not ("spar" or "rush" or "nearest" or "orca" or "kite")) throw new ArgumentException("Unexpected strategy");
             int seed=args.Length>2?int.Parse(args[2]):Random.Shared.Next(1,99999);
-            Console.WriteLine($"ABC 3V3 | {mode} vs {spar} | seed {seed}");
-            await Play(mode,spar,seed,!args.Contains("--batch"));
+            if (args.Skip(3).Any(a => a is not ("--swap" or "--batch"))) throw new ArgumentException("Unexpected match option");
+            bool swap = args.Contains("--swap");
+            Console.WriteLine($"ABC 3V3 | {mode} vs {spar} | seed {seed} | swap {swap}");
+            await Play(mode,spar,seed,!args.Contains("--batch"),swap);
             return 0;
         }
         catch(Exception ex){ Console.Error.WriteLine(ex.Message+" (artifacts/match.log)");Log(ex.ToString());return 1; }

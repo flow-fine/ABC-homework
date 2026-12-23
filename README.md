@@ -1,30 +1,38 @@
-# ABC-homework · Robocode Tank Royale 3V3
+# ABC · Robocode Tank Royale 3V3
 
-我们用 C# 和 .NET 8 开发 3 个能自主作战的坦克程序。先跑通第一场比赛，再用相同的对手、地图、轮数和随机种子比较每次改动的得分和胜率。
+**先看比赛**：下载后双击 [第一场回放.html](docs/第一场回放.html)。用 Edge 或 Chrome 打开，青色是 ABC，橙色是本地陪练。空格暂停，方向键逐回合查看。单独转发这个 HTML 也能看，无需安装开发环境。
 
-第一次参加？先看 [3V3 坦克赛 · 五问五答](docs/Robocode-3V3坦克赛-五问五答.pdf)，了解怎么参赛、练习和计分。
+**自己打一场**：Windows 10/11 x64，先完整解压项目，在项目根目录双击 **Start.cmd**。第一次从 GitHub 获取源码时需联网下载 .NET 8 SDK、Java 17、官方服务器与 NuGet 包，之后的本地练习只连接本机。等命令窗口生成成绩后，浏览器自动打开本场回放。比赛先由官方裁判跑完，再播放记录。每次运行都会覆盖 artifacts/replay.html 和 artifacts/last.json，想保留就先另存。
 
-## 第一次下载
+- 没有自动打开浏览器：直接打开 artifacts/replay.html。启动报错先查看窗口提示和 artifacts/match.log；修改代码或拉取新版后双击 **Build.cmd** 重建，再运行 Start.cmd。
+- 下载源码：GitHub 页面选 **Code → Download ZIP** 并解压；或执行下方命令。安装包、缓存和编译产物不随 Git 上传。
 
-在准备存放项目的位置打开终端：
-
-```sh
+~~~sh
 git clone https://github.com/flow-fine/ABC-homework.git
 cd ABC-homework
-```
+~~~
 
-只想阅读资料也可以用 GitHub 的 **Code → Download ZIP** 下载快照。想持续同步，请使用上面的 Git 命令克隆。
+已有 Git 副本，在主分支执行 git pull --ff-only。参与开发前接受邀请，更新后从 main 开自己的功能分支。
 
-## 以后更新
+## 怎么练
 
-在已有的 `ABC-homework` 文件夹里打开终端，切到主分支后执行：
+直接双击默认用就近攻击对阵基础巡航陪练，随机生成开局。想比较打法，在项目文件夹的地址栏输入 cmd，回车后任选一行：
 
-```sh
-git pull --ff-only
-```
+~~~bat
+Start.cmd nearest spar 42
+Start.cmd nearest rush 105
+Start.cmd focus rush 105
+Start.cmd nearest nearest 211
+~~~
 
-## 团队开发
+第一个参数是我方选敌方式：nearest 就近，focus 协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。第三个数字控制六车初始位置与朝向。同一开局不保证战斗过程和比分完全相同。
 
-- 参与开发的队友先接受仓库协作者邀请，从更新后的 `main` 新建自己的功能分支。
-- 每次只改一项策略，记录提交号、测试条件和成绩，方便比较和回退。
-- 正式比赛前断网试跑全部 3 个 Bot，每个 Bot 的内存上限为 200M。
+## 版本与交付
+
+- [课程五问五答](docs/Robocode-3V3坦克赛-五问五答.pdf) · [实验方法及结论](docs/实验记录.md) · [逐场数据](docs/对照赛.csv)
+- src/Pilot：C#、.NET 8、官方 Bot API 1.6.0。A/B/C 是三个独立进程，靠官方队伍频道互报位置与发现的敌人。共享逻辑，各自独立决策。集火模式按距离、队友可达性、敌人能量、情报时效和当前目标加权选择，不保证三车永远同一目标。
+- src/Arena：启动官方 Tank Royale Server 1.6.0，连接裁判和观战接口，检查 3+3 阵容、出生位置和两行团队计分，输出对局记录。观战数据只用于统计和回放，不发送给 Bot。
+- bots：在本地构建完成后，向官方 GUI 添加项目的 bots 目录，选择 **ABC 整队** 启动，不要再单独加入 A/B/C。比赛机器需保留 bots、artifacts/Pilot 以及 tmp/runtime（或 tmp/sdk）相对位置。不要只交三个 JSON，也不要用练习脚本作为正式参赛入口。最终目录格式及评测参数以老师要求为准。
+- tools/compare.ps1：自动重复 32 场对照并保存结果。tools/build.ps1：下载并校验工具链，按 NuGet 锁文件发布；运行期不还原依赖。
+
+[官方入门教程](https://robocode.dev/tutorial/getting-started.html) · [比赛平台 1.6.0](https://github.com/robocode-dev/tank-royale/releases/tag/v1.6.0) · [C# API 1.6.0](https://www.nuget.org/packages/Robocode.TankRoyale.BotApi/1.6.0)

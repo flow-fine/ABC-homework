@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ABC · 3V3 战术回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a121c;color:#e6f1f8;font:15px 'Segoe UI','Microsoft YaHei',sans-serif;--blue:#45e3ca;--red:#ffa568}main{max-width:1160px;margin:auto;padding:22px 24px 32px}header,.row,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:14px}header{margin-bottom:20px}h1{font-size:21px;margin:0;letter-spacing:.5px}strong{color:var(--blue)}small,.dim{color:#a4b8c6}small{font-size:13px}section{display:grid;grid-template-columns:minmax(0,1fr) 296px;gap:24px}canvas{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #304256}aside{align-self:start}.score{padding:18px 18px 14px;border-radius:12px;background:#162536;margin-bottom:18px}.big{font:bold 32px 'Segoe UI';margin:7px 0 3px;font-variant-numeric:tabular-nums}.team{color:var(--blue);margin:20px 0}.away{color:var(--red)}.line{gap:9px;margin:10px 0;font-size:13px;color:#ecf2f6}.line>span{width:52px}.line>b{text-align:right;width:30px;font-variant-numeric:tabular-nums}i{display:block;height:7px;border-radius:4px;background:#293d4d;flex:1;overflow:hidden}em{display:block;height:100%;background:var(--blue);border-radius:4px}.away em{background:var(--red)}.note{font-size:13px;line-height:1.8;color:#acc0ce;border-top:1px solid #293d4d;padding-top:12px}nav{margin-top:15px;gap:9px;flex-wrap:wrap}button,select{background:#1b2e41;font:inherit;color:inherit;border:1px solid #35495c;border-radius:7px;padding:8px 13px;cursor:pointer}button:hover,select:hover{border-color:#71c9c4}#play{background:var(--blue);color:#071c20;font-weight:bold;min-width:74px}input{width:100%;margin:15px 0 0;accent-color:var(--blue);cursor:pointer}#clock{margin-left:auto;font-variant-numeric:tabular-nums}#status{color:#d3e1e8;font-weight:600}.tag{font-size:12px;text-transform:uppercase;letter-spacing:1.4px}p{margin:6px 0}
+@media(min-width:900px){main{max-width:min(1160px,calc(129vh + 120px))}section{grid-template-columns:minmax(0,1fr) minmax(240px,26%)}aside{font-size:14px}}@media(max-width:890px){main{padding:14px}section{grid-template-columns:1fr;gap:8px}aside{display:grid;grid-template-columns:1fr 1fr;column-gap:15px}.score,.note{grid-column:1/-1}.team{margin:6px 0}.score{margin:8px 0;padding:10px}.big{font-size:24px}header small{display:none}#clock{font-size:12px}button,select{padding:7px}nav{gap:6px}}
+</style>
+<main><header><h1><strong>ABC</strong>　3V3 战术回放</h1><small>Robocode Tank Royale 1.6.0　 /　800 × 600</small></header>
+<section><div><canvas id="board" width="1600" height="1200" aria-label="上方为北，青色为我方，橙色为陪练"></canvas>
+<input id="seek" type="range" min="0" value="0" aria-label="比赛进度"><nav><button id="play">播放</button><button id="reset">重看</button><select id="rate" aria-label="倍速"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select><span id="clock"></span></nav></div>
+<aside><div class="score"><div class="row"><span id="status">比赛回放</span><small id="seed"></small></div><div id="score" class="big"></div><small id="label"></small></div>
+<div id="us" class="team"></div><div id="them" class="team away"></div><div class="note"><p id="modes"></p><p id="memory"></p><p>空格暂停或播放，方向键逐回合查看。拖动进度条可跳到任意时刻。</p><p>画面根据本机官方裁判的观战数据绘制，比分为本场最终总分。</p></div></aside></section></main>
+<script>
+'use strict';
+const {summary:s,frames}=/*DATA*/;
+const el=id=>document.getElementById(id), g=el('board').getContext('2d'), colors=['#45e3ca','#ffa568'], names=['A','B','C','A','B','C'],end=frames.length-1;
+let f=0,playing=false,last=0,carry=0;
+el('seed').textContent='开局 '+s.seed;
+el('seek').max=end;
+el('score').innerHTML='<span style="color:'+colors[0]+'">'+s.us+'</span> : <span style="color:'+colors[1]+'">'+s.other+'</span>';
+el('status').textContent='最终得分 · '+(s.us>s.other?'ABC 领先':s.us<s.other?'陪练领先':'同分');
+el('label').textContent='ABC（青） 对阵 Rival（橙）';
+const styleName={focus:'协同集火',nearest:'就近攻击',spar:'基础巡航',rush:'突击追击'};
+el('modes').textContent='我方：'+styleName[s.mode]+'　陪练：'+styleName[s.spar];
+el('memory').textContent='我方单车最高工作集 '+Math.max(...s.peaks.slice(0,3)).toFixed(1)+' MiB';
+for(let i=0;i<6;i++){
+ const side=el(i<3?'us':'them');if(i%3===0)side.innerHTML='<div class="row"><b>'+(i?'RIVAL　陪练':'ABC　我方')+'</b><span id="alive'+i+'"></span></div>';
+ side.insertAdjacentHTML('beforeend','<div class="line"><span>'+(i<3?'ABC-':'Rival-')+names[i]+'</span><i><em id="bar'+i+'"></em></i><b id="val'+i+'"></b></div>');
+}
+function draw(){const state=frames[f];g.setTransform(2,0,0,2,0,0);g.fillStyle='#112333';g.fillRect(0,0,800,600);
+ for(let i=0;i<=800;i+=25){g.strokeStyle=i%100===0?'#243c4d':'#1a3142';g.lineWidth=.8;g.beginPath();g.moveTo(i,0);g.lineTo(i,600);g.moveTo(0,i);g.lineTo(800,i);g.stroke()}
+ g.strokeStyle='#29445a';g.beginPath();g.arc(400,300,73,0,Math.PI*2);g.stroke();g.fillStyle='#385569';g.font='bold 14px Segoe UI';g.textAlign='center';g.fillText('3  V  3',400,305);
+ const energy=Array(6).fill(0);
+ for(const [i,x,y,d,a,e] of state.bots){const col=colors[+(i>=3)];energy[i]=Math.max(0,e);g.save();g.translate(x,600-y);g.save();g.rotate(-d*Math.PI/180);g.fillStyle='#08121b';g.fillRect(-16,-15,32,30);
+ for(const h of [-14,9]){g.fillStyle=col;g.fillRect(-15,h,30,5);g.fillStyle='#173141';for(let t=-13;t<15;t+=5)g.fillRect(t,h,1.8,5)}g.fillStyle=col;g.fillRect(-14,-8,28,16);g.fillStyle='#12293a';g.fillRect(-10,-6,20,12);g.restore();
+ g.rotate(-a*Math.PI/180);g.fillStyle=col;g.fillRect(0,-2.5,23,5);g.fillRect(20,-3.5,4,7);g.beginPath();g.arc(0,0,8,0,Math.PI*2);g.fill();g.fillStyle='#0b1e29';g.beginPath();g.arc(0,0,4.5,0,Math.PI*2);g.fill();g.restore();
+ g.font='bold 15px Segoe UI';g.fillStyle=col;g.fillText(names[i],x,600-y+(y>562?33:-21));}
+ for(const [i,x,y] of state.bullets){g.fillStyle=colors[+(i>=3)];g.beginPath();g.arc(x,600-y,3.7,0,Math.PI*2);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(x,600-y,1.6,0,Math.PI*2);g.fill()}
+ for(let i=0;i<6;i++){el('bar'+i).style.width=Math.min(100,energy[i])+'%';el('val'+i).textContent=energy[i]||'—';if(i%3===0)el('alive'+i).textContent=energy.slice(i,i+3).filter(e=>e>0).length+' / 3'}
+ el('clock').textContent='回合 '+(f+1)+' / '+frames.length;el('seek').value=f;
+}
+function setPlay(b){playing=b;last=performance.now();carry=0;el('play').textContent=b?'暂停':f===end?'再看':'播放'}
+function toggle(){if(f===end)f=0;setPlay(!playing);draw()}
+el('play').onclick=toggle;el('reset').onclick=()=>{f=0;draw();setPlay(true)};
+el('seek').oninput=e=>{f=+e.target.value;draw();setPlay(false)};
+document.addEventListener('keydown',e=>{if(e.target.matches('select,button,input') && e.code==='Space')return;if(e.code==='Space'){e.preventDefault();toggle()}if(e.code==='ArrowRight'||e.code==='ArrowLeft'){e.preventDefault();f=Math.min(end,Math.max(0,f+(e.code==='ArrowRight'?1:-1)));draw();setPlay(false)}});
+function step(t){if(playing){carry+=Math.max(0,Math.min(100,t-last))*.03*Number(el('rate').value);last=t;if(carry>=1){f=Math.min(end,f+Math.floor(carry));carry%=1;draw();if(f===end)setPlay(false)}}requestAnimationFrame(step)}
+draw();setPlay(true);requestAnimationFrame(step);
+</script></html>

@@ -1,0 +1,9 @@
+{
+  "name": "ABC-A",
+  "version": "1.0",
+  "authors": [
+    "ABC"
+  ],
+  "platform": ".NET 8",
+  "programmingLang": "C#"
+}

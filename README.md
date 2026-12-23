@@ -18,7 +18,9 @@ cd ABC-homework
 
 ## 和 AI 队伍打
 
-双击 **vs-Orca.cmd** 挑战虎鲸，或 **vs-Kite.cmd** 挑战风筝。两支队伍由不同的子代理分别编写，比赛时在本机运行 C# 程序，不需要调用在线模型。青色始终是 ABC。已有旧版的同学先运行 **Build.cmd**。
+[新开局挑战报告](docs/新开局挑战.md) · [128 场逐场成绩](docs/新开局挑战.csv) · [对阵彗星回放](docs/彗星换边赛.html)
+
+双击 **vs-Comet.cmd** 挑战彗星（Gemini），**vs-Kite.cmd** 挑战风筝（DeepSeek），或 **vs-Orca.cmd** 挑战虎鲸。三支队伍的打法来自不同的子代理，比赛时在本机运行 C# 程序，不需要调用在线模型。青色始终是 ABC。已有旧版的同学先运行 **Build.cmd**。
 
 [32 场换边赛战报](docs/AI擂台赛.md) · [逐场数据](docs/AI擂台赛.csv) · [对阵虎鲸回放](docs/对阵虎鲸.html) · [对阵风筝回放](docs/对阵风筝.html)
 
@@ -27,6 +29,7 @@ cd ABC-homework
 直接双击默认用按需控火对阵基础巡航陪练，随机生成开局。想比较打法，在项目文件夹的地址栏输入 cmd，回车后任选一行：
 
 ~~~bat
+Start.cmd balance comet 6116 --swap
 Start.cmd balance kite 512
 Start.cmd limit weave 3201 --swap
 Start.cmd weave kite 501
@@ -40,7 +43,7 @@ Start.cmd nearest orca 301 --swap
 Start.cmd nearest kite 301
 ~~~
 
-第一个参数是我方策略：balance 根据移动预判误差在错峰变向和控火稳分间选择，bank 按扫描轨迹调整瞄准和走位、就近补刀，limit 采用同样的瞄准与补刀但降低远射火力并保留旧走位，weave 就近选敌并错峰变向，nearest 原版就近攻击，focus 原版协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。另有 orca 虎鲸、kite 风筝和 weave 旧版 ABC。第三个数字控制六车初始位置与朝向。加 --swap 在相同开局下互换两队的位置和朝向。同一开局不保证战斗过程和比分完全相同。
+第一个参数是我方策略：balance 根据移动预判误差在错峰变向和控火稳分间选择，bank 按扫描轨迹调整瞄准和走位、就近补刀，limit 采用同样的瞄准与补刀但降低远射火力并保留旧走位，weave 就近选敌并错峰变向，nearest 原版就近攻击，focus 原版协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。另有 comet 彗星、orca 虎鲸、kite 风筝和 weave 旧版 ABC。第三个数字控制六车初始位置与朝向。加 --swap 在相同开局下互换两队的位置和朝向。同一开局不保证战斗过程和比分完全相同。
 
 稳分对照：先运行 Build.cmd，然后用 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\challenge.ps1 -ScoreCheck` 复跑 B 组 352 场；末尾追加 `-SetA` 改为 A 组 352 场。分组统计会列出 ABC 总分、最低两成场次的平均得分、低于 300 分及落后至少 300 分的次数。
 

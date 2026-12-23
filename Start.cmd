@@ -7,6 +7,7 @@ if not exist "artifacts\Pilot\Pilot.dll" goto setup
 if not exist "artifacts\Arena\Arena.dll" goto setup
 if /i "%~2"=="orca" if not exist "artifacts\Rivals\Rivals.dll" goto setup
 if /i "%~2"=="kite" if not exist "artifacts\Rivals\Rivals.dll" goto setup
+if /i "%~2"=="comet" if not exist "artifacts\Rivals\Rivals.dll" goto setup
 if not exist "tmp\server.jar" goto setup
 if not exist "tmp\jre" goto setup
 goto run

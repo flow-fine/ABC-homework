@@ -1,8 +1,11 @@
 # Build.cmd first. The full default set has eight openings x two sides x two opponents.
-param([ValidateRange(1,100)][int]$Openings = 8, [ValidateSet('nearest','focus','weave','bank','limit','balance')][string]$Mode = 'nearest', [int]$FirstSeed = 301, [switch]$KiteCheck, [switch]$Stability, [switch]$ScoreCheck, [switch]$SetA)
+param([ValidateRange(1,100)][int]$Openings = 8, [ValidateSet('nearest','focus','weave','bank','limit','balance')][string]$Mode = 'nearest', [int]$FirstSeed = 301, [switch]$KiteCheck, [switch]$Stability, [switch]$ScoreCheck, [switch]$SetA, [switch]$ChallengeCheck)
 $ErrorActionPreference = 'Stop'
 if ($SetA -and !$ScoreCheck) { throw 'Use -SetA with -ScoreCheck.' }
 $custom = $PSBoundParameters.ContainsKey('Mode') -or $PSBoundParameters.ContainsKey('FirstSeed') -or $PSBoundParameters.ContainsKey('Openings')
+if ($ChallengeCheck -and ($Stability -or $ScoreCheck -or $KiteCheck -or $custom)) {
+    throw 'Use -ChallengeCheck by itself for the fixed Comet and Kite schedule.'
+}
 if (($Stability -or $ScoreCheck) -and (($Stability -and $ScoreCheck) -or $KiteCheck -or $custom)) {
     throw 'Select one fixed schedule (-Stability or -ScoreCheck) without custom match options.'
 }
@@ -13,7 +16,9 @@ $csv = Join-Path $out.FullName 'scores.csv'
 $rows = @()
 Write-Host "Match files: $out"
 # In a normal run rotate opponents, in a paired test rotate ABC strategies.
-$schedule = if ($ScoreCheck) {
+$schedule = if ($ChallengeCheck) {
+    foreach ($seed in 6101..6132) { [pscustomobject]@{ seed=$seed } }
+} elseif ($ScoreCheck) {
     foreach ($set in @(
         @{ rival='kite'; seeds=3101..3116 }, @{ rival='weave'; seeds=3201..3212 },
         @{ rival='orca'; seeds=3301..3304 }, @{ rival='rush'; seeds=3401..3404 },
@@ -42,14 +47,15 @@ $i = 0
 foreach ($match in $schedule) {
     $seed = $match.seed
     $base = $null
-    $variants = if ($ScoreCheck) { 'weave','bank','limit','balance' }
+    $variants = if ($ChallengeCheck) { 'comet','kite' }
+        elseif ($ScoreCheck) { 'weave','bank','limit','balance' }
         elseif ($Stability) { 'nearest','weave' }
         elseif ($KiteCheck) { 'nearest','focus' }
         else { 'orca','kite' }
     if ($i++ % 2) { [array]::Reverse($variants) }
     foreach ($variant in $variants) {
         $opp = if ($paired) { $match.rival } else { $variant }
-        $strategy = if ($paired) { $variant } else { $Mode }
+        $strategy = if ($ChallengeCheck) { 'balance' } elseif ($paired) { $variant } else { $Mode }
         foreach ($side in @('normal','swap')) {
             $swap = $side -eq 'swap'
             $options = @($strategy,$opp,$seed)

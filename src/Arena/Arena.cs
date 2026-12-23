@@ -81,7 +81,7 @@ static partial class Arena
         for (int i = 0; i < 6; ++i)
         {
             var psi = new ProcessStartInfo(Environment.ProcessPath!);
-            var project = i >= 3 && opponent is ("orca" or "kite") ? "Rivals" : "Pilot";
+            var project = i >= 3 && opponent is ("orca" or "kite" or "comet") ? "Rivals" : "Pilot";
             psi.ArgumentList.Add(Path.Combine(dir, project, project + ".dll"));
             psi.ArgumentList.Add(Names[i]); psi.ArgumentList.Add(i<3 ? strategy : opponent);
             psi.Environment["SERVER_URL"] = uri.AbsoluteUri;
@@ -148,7 +148,7 @@ static partial class Arena
             using var guard = File.Open(Path.Combine(dir,"arena.lock"),FileMode.OpenOrCreate,FileAccess.Write,FileShare.None);
             File.WriteAllText(pathLog, "");
             string mode=args.ElementAtOrDefault(0) ?? "balance", spar=args.ElementAtOrDefault(1) ?? "spar";
-            if (mode is not ("nearest" or "focus" or "weave" or "bank" or "limit" or "balance") || spar is not ("spar" or "rush" or "nearest" or "orca" or "kite" or "weave")) throw new ArgumentException("Unexpected strategy");
+            if (mode is not ("nearest" or "focus" or "weave" or "bank" or "limit" or "balance") || spar is not ("spar" or "rush" or "nearest" or "orca" or "kite" or "comet" or "weave")) throw new ArgumentException("Unexpected strategy");
             int seed=args.Length>2?int.Parse(args[2]):Random.Shared.Next(1,99999);
             if (args.Skip(3).Any(a => a is not ("--swap" or "--batch"))) throw new ArgumentException("Unexpected match option");
             bool swap = args.Contains("--swap");

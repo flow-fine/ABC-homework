@@ -12,6 +12,7 @@ Bot bot = args[1] switch
 {
     "orca" => new Orca(info, seat),
     "kite" => new Kite(info, seat),
+    "comet" => new Comet(info, seat),
     _ => throw new ArgumentException("Unknown challenger")
 };
 bot.Start();

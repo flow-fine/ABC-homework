@@ -1,0 +1,48 @@
+# .NET, edit and build output
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+*.nupkg
+*.snupkg
+*.pdb
+
+# Local matches and diagnostics
+*.log
+/replays/
+/recordings/
+/tmp/
+
+# Course bundles and installers
+*.7z
+*.zip
+*.rar
+*.msi
+*.exe
+*.jar
+
+# Private settings and signing material
+.env
+.env.*
+!.env.example
+*.local.json
+secrets.json
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+id_rsa
+id_ed25519
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

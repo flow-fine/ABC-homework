@@ -1,63 +1,84 @@
-# ABC · Robocode Tank Royale 3V3
+# ABC 战队 · Robocode Tank Royale 3V3
 
-**当前默认：按需控火（balance）。** [稳分对照战报](docs/稳分对照.md) · [逐场数据](docs/稳分对照.csv) · [原开局复测](docs/稳分复测.html) · [新版最低分回放](docs/稳分低分局.html)。已有项目请先运行 **Build.cmd** 重新编译。
+我们用 C# 和 .NET 8 写了三辆会互通敌情的坦克。你选对手，ABC-A、B、C 自己找目标、走位和开火。六辆车在本机打完一场，浏览器就会打开回放。
 
-**离线交付**：[实验报告 PDF](docs/ABC-3V3-实验报告.pdf) · [裁判机启动说明](tools/submission/README.txt)。在已完成 Build.cmd 的 Windows x64 开发机上运行 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\package.ps1`。打包脚本会重新发布参赛程序，首次准备时下载并校验 .NET 8 运行时。提交 `artifacts/ABC-3V3-Submit-Win64.zip`，完整解压后将 `ABC-Team/bots` 加入比赛平台，仅启动 **ABC** 整队。包内有源码、PDF 与逐场成绩，不附练习裁判或陪练。
+**[下载 Windows 免安装体验包（约 81 MB）](https://github.com/flow-fine/ABC-homework/releases/download/play-v1.0.0/ABC-3V3-Play-Win64.zip)**　·　[只看一场：ABC 对彗星（123 KB）](https://github.com/flow-fine/ABC-homework/releases/download/play-v1.0.0/ABC-vs-Comet-6116.html)　·　[四页实验报告](docs/ABC-3V3-实验报告.pdf)
 
-**先看比赛**：下载后双击 [第一场回放.html](docs/第一场回放.html)。用 Edge 或 Chrome 打开，青色是 ABC，橙色是本地陪练。空格暂停，方向键逐回合查看。单独转发这个 HTML 也能看，无需安装开发环境。
+## 第一次玩
 
-**自己打一场**：Windows 10/11 x64，先完整解压项目，在项目根目录双击 **Start.cmd**。第一次从 GitHub 获取源码时需联网下载 .NET 8 SDK、Java 17、官方服务器与 NuGet 包，之后的本地练习只连接本机。等命令窗口生成成绩后，浏览器自动打开本场回放。比赛先由官方裁判跑完，再播放记录。每次运行都会覆盖 artifacts/replay.html 和 artifacts/last.json，想保留就先另存。
+1. 在 **Windows 10 / 11 x64** 上完整解压体验包，打开 **ABC-Play** 文件夹，双击 **Start.cmd**。保留旁边的 **game** 文件夹，无需安装 Java 或 .NET。
+2. 按数字选对手。第一次可以按 **1** 熟悉画面，再按 **3** 看看风筝会不会抓住我们落单的车。
+3. 等比赛结束，浏览器会打开 **Replay.html**。回到命令窗口就能再开一局，每局随机出生；按 **0** 退出。
 
-- 没有自动打开浏览器：直接打开 artifacts/replay.html。启动报错先查看窗口提示和 artifacts/match.log；修改代码或拉取新版后双击 **Build.cmd** 重建，再运行 Start.cmd。
-- 下载源码：GitHub 页面选 **Code → Download ZIP** 并解压；或执行下方命令。安装包、缓存和编译产物不随 Git 上传。
+| 按键 | 对手 | 观战时可以留意 |
+| :--: | --- | --- |
+| 1 | 基础陪练 | 看 ABC 三辆车怎么分开走位，靠近墙边时怎样转向。 |
+| 2 | 彗星 Comet | 看它什么时候让几辆车一起瞄准能量较低的目标。 |
+| 3 | 风筝 Kite | 留意哪队先损失一辆车，剩下两辆还能不能互相支援。 |
+| 4 | 虎鲸 Orca | 观察它在近处的敌人和远处能量较低的敌人之间怎么选。 |
 
-~~~sh
-git clone https://github.com/flow-fine/ABC-homework.git
-cd ABC-homework
-~~~
+**只想看录像？** 用 Edge 或 Chrome 打开上方单独下载的 HTML，或体验包里的 **先看一场.html**。青色是 ABC，橙色是对方。空格暂停或继续，左右键逐帧看，也可以拖动进度条或调倍速。
 
-已有 Git 副本，在主分支执行 git pull --ff-only。参与开发前接受邀请，更新后从 main 开自己的功能分支。
+![ABC 与彗星对战，第 110 帧，六辆坦克均在场；右侧显示两队的能量和最终比分](docs/abc-vs-comet.png)
 
-## 和 AI 队伍打
+*开局 6116，双方换边。图中能量条跟着回放变化，右上角 636∶372 是全场最终比分。*
 
-[新开局挑战报告](docs/新开局挑战.md) · [128 场逐场成绩](docs/新开局挑战.csv) · [对阵彗星回放](docs/彗星换边赛.html)
+<details>
+<summary>下载、打开回放和保存比赛的常见问题</summary>
 
-双击 **vs-Comet.cmd** 挑战彗星（Gemini），**vs-Kite.cmd** 挑战风筝（DeepSeek），或 **vs-Orca.cmd** 挑战虎鲸。三支队伍的打法来自不同的子代理，比赛时在本机运行 C# 程序，不需要调用在线模型。青色始终是 ABC。已有旧版的同学先运行 **Build.cmd**。
+- **找不到菜单？** 在 [发布页](https://github.com/flow-fine/ABC-homework/releases/tag/play-v1.0.0) 的 Assets 里选 **ABC-3V3-Play-Win64.zip**。绿色 Code 菜单的 Download ZIP 和发布页的 Source code 都是开发源码，启动方式不同。
+- **没弹出浏览器？** 比赛结束后，双击与 Start.cmd 同目录的 Replay.html。下一局会覆盖它，想保留就先改名或复制。单独发这个文件，队友也能看。
+- **窗口报错？** 确认已经全部解压到可写的文件夹，只开一个练习窗口。还不行就查看 `game/artifacts/match.log`，把报错发给队友。
+- **可以手动开车或联机吗？** 这个版本由程序驾驶，只做本地自动对战。下载完成后可断网运行。彗星、风筝和虎鲸分别由 Gemini、DeepSeek 和 GPT 协助编写，实战运行本机 C# 程序，不调用在线模型。
 
-[32 场换边赛战报](docs/AI擂台赛.md) · [逐场数据](docs/AI擂台赛.csv) · [对阵虎鲸回放](docs/对阵虎鲸.html) · [对阵风筝回放](docs/对阵风筝.html)
+</details>
 
-## 怎么练
+## 三辆车怎么配合
 
-直接双击默认用按需控火对阵基础巡航陪练，随机生成开局。想比较打法，在项目文件夹的地址栏输入 cmd，回车后任选一行：
+三辆车运行同一套 [驾驶程序](src/Pilot/Pilot.cs)，各自做决定。默认策略叫 **按需控火（balance）**。我们既看总分，也关心不利开局时还能拿多少分。
 
-~~~bat
-Start.cmd balance comet 6116 --swap
-Start.cmd balance kite 512
-Start.cmd limit weave 3201 --swap
-Start.cmd weave kite 501
-Start.cmd nearest kite 501
-Start.cmd nearest spar 42
-Start.cmd nearest rush 105
-Start.cmd focus rush 105
-Start.cmd nearest nearest 211
-Start.cmd nearest orca 301
-Start.cmd nearest orca 301 --swap
-Start.cmd nearest kite 301
-~~~
+- **共享情报。** A、B、C 错开时间，在队伍频道报告自己的位置和刚扫到的敌人。每辆车优先考虑附近的威胁，过期的情报会被丢掉。
+- **判断什么时候值得开火。** 坦克会用之后的扫描结果检查之前的预判。发现对方常变向、短距离预判更准时，就缩短瞄准提前量，降低远射火力。开炮前还会检查队友是否可能挡在弹道上。
+- **分开走位。** 三辆车在不同时间改变方向，同时避开墙壁和队友。观战端记录全场数据供我们复盘，坦克决策只使用自身感知和队内消息。
 
-第一个参数是我方策略：balance 根据移动预判误差在错峰变向和控火稳分间选择，bank 按扫描轨迹调整瞄准和走位、就近补刀，limit 采用同样的瞄准与补刀但降低远射火力并保留旧走位，weave 就近选敌并错峰变向，nearest 原版就近攻击，focus 原版协同集火。第二个是陪练：spar 基础巡航，rush 突击追击，nearest 同款就近策略。另有 comet 彗星、orca 虎鲸、kite 风筝和 weave 旧版 ABC。第三个数字控制六车初始位置与朝向。加 --swap 在相同开局下互换两队的位置和朝向。同一开局不保证战斗过程和比分完全相同。
+## 实战结果与复盘
 
-稳分对照：先运行 Build.cmd，然后用 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\challenge.ps1 -ScoreCheck` 复跑 B 组 352 场；末尾追加 `-SetA` 改为 A 组 352 场。分组统计会列出 ABC 总分、最低两成场次的平均得分、低于 300 分及落后至少 300 分的次数。
+我们用 32 个新开局分别对阵两支陪练，每个开局再交换双方位置和朝向打一场。胜负按官方裁判给出的两队总分判断。
 
-[上版错峰变向战报](docs/错峰变向.md)。在项目根目录运行 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\challenge.ps1 -Stability` 可复跑 112 场对照，逐场数据和回放保存在 artifacts 的新目录里。无参数运行脚本仍使用旧版 nearest，以复现原擂台赛。
+| 对手 | ABC 胜负 | ABC 累计得分 | 对手累计得分 |
+| --- | ---: | ---: | ---: |
+| 彗星 | 64 胜 0 负 | 50,350 | 8,909 |
+| 风筝 | 54 胜 10 负 | 40,686 | 20,397 |
+| **合计** | **118 胜 10 负** | **91,036** | **29,306** |
 
-## 版本与交付
+**为什么要换边？** 对风筝的开局 6110，ABC 在[原位](docs/风筝新开局换边.html)打出 760∶162，[换边](docs/风筝新开局败局.html)后却以 281∶707 落败。可以把两份 HTML 下载到本地，对照看哪辆车先离队、哪一方先减员。老师和其他小组的队伍没有参加这次测试，结果只代表本地陪练。
 
-- [课程五问五答](docs/Robocode-3V3坦克赛-五问五答.pdf) · [实验方法及结论](docs/实验记录.md) · [逐场数据](docs/对照赛.csv)
-- src/Pilot：C#、.NET 8、官方 Bot API 1.6.0。A/B/C 是三个独立进程，靠官方队伍频道互报位置与发现的敌人。共享逻辑，各自独立决策。集火模式按距离、队友可达性、敌人能量、情报时效和当前目标加权选择，不保证三车永远同一目标。
-- src/Rivals：独立的本地陪练项目，不加入 ABC 参赛包。tools/challenge.ps1 可自动打完换边赛。
-- src/Arena：启动官方 Tank Royale Server 1.6.0，连接裁判和观战接口，检查 3+3 阵容、出生位置和两行团队计分，输出对局记录。观战数据只用于统计和回放，不发送给 Bot。
-- bots：在本地构建完成后，向官方 GUI 添加项目的 bots 目录，选择 **ABC 整队** 启动，不要再单独加入 A/B/C。比赛机器需保留 bots、artifacts/Pilot 以及 tmp/runtime（或 tmp/sdk）相对位置。不要只交三个 JSON，也不要用练习脚本作为正式参赛入口。最终目录格式及评测参数以老师要求为准。
-- tools/compare.ps1：自动重复 32 场对照并保存结果。tools/build.ps1：下载并校验工具链，按 NuGet 锁文件发布；运行期不还原依赖。
+[128 场战报](docs/新开局挑战.md) · [逐场成绩 CSV](docs/新开局挑战.csv) · [课程五问五答](docs/Robocode-3V3坦克赛-五问五答.pdf)
 
-[官方入门教程](https://robocode.dev/tutorial/getting-started.html) · [比赛平台 1.6.0](https://github.com/robocode-dev/tank-royale/releases/tag/v1.6.0) · [C# API 1.6.0](https://www.nuget.org/packages/Robocode.TankRoyale.BotApi/1.6.0)
+<details>
+<summary>从第一版到现在：选敌、走位和控火是怎么改的？</summary>
+
+| 实验 | 当时要回答的问题 | 资料 |
+| --- | --- | --- |
+| 选敌 | 三辆车应该一起追一个目标，还是先处理近处的威胁？ | [实验记录](docs/实验记录.md) · [数据](docs/对照赛.csv) · [第一场回放](docs/第一场回放.html) |
+| 早期擂台赛 | 换边后，对虎鲸和风筝的成绩有什么变化？ | [战报](docs/AI擂台赛.md) · [数据](docs/AI擂台赛.csv) · [虎鲸](docs/对阵虎鲸.html) · [风筝](docs/对阵风筝.html) |
+| 走位 | 三辆车错开变向时间，能否减少被连续命中？ | [112 场对照](docs/错峰变向.md) · [数据](docs/错峰变向.csv) |
+| 控火 | 哪套策略能让得分最低的两成对局也多拿一些分？ | [稳分对照](docs/稳分对照.md) · [数据](docs/稳分对照.csv) · [低分局](docs/稳分低分局.html) · [原开局复测](docs/稳分复测.html) |
+
+在线浏览仓库时，HTML 文件会显示源代码。点文件页右上角的 **Download raw file**，再用浏览器打开下载的文件。
+
+</details>
+
+## 读代码、复跑实验或准备交作业
+
+| 想做什么 | 从这里开始 |
+| --- | --- |
+| 看坦克如何决策 | [Pilot.cs](src/Pilot/Pilot.cs)：Run 负责每回合调度，SelectEnemy 选敌，Aim 瞄准，Move 走位。 |
+| 研究三个对手 | [彗星](src/Rivals/Comet.cs) · [风筝](src/Rivals/Kite.cs) · [虎鲸](src/Rivals/Orca.cs) |
+| 看裁判怎样计分、回放怎样生成 | [Arena](src/Arena/Arena.cs) 启动官方服务器并检查阵容，[Trace](src/Arena/Trace.cs) 记录成绩和每帧画面，[回放页面](src/Arena/replay.html) 负责展示。 |
+| 复现一场或一批比赛 | [开发与复现实验指南](docs/开发与复现.md) |
+| 准备正式比赛 | [裁判机启动说明](tools/submission/README.txt) · [打包脚本](tools/package.ps1) · [实验报告](docs/ABC-3V3-实验报告.pdf) |
+
+**交作业用 Submit 包。** 体验版 Play 附带本地裁判和陪练。正式包由比赛主机提供平台和 Java，完整解压后添加 `ABC-Team/bots` 目录，只启动 **ABC** 整队一次。最终格式和比赛参数以老师通知为准。
+
+[官方入门](https://robocode.dev/tutorial/getting-started.html) · [Tank Royale 1.6.0](https://github.com/robocode-dev/tank-royale/releases/tag/v1.6.0) · [C# Bot API 1.6.0](https://www.nuget.org/packages/Robocode.TankRoyale.BotApi/1.6.0)

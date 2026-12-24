@@ -2,6 +2,8 @@
 
 **当前默认：按需控火（balance）。** [稳分对照战报](docs/稳分对照.md) · [逐场数据](docs/稳分对照.csv) · [原开局复测](docs/稳分复测.html) · [新版最低分回放](docs/稳分低分局.html)。已有项目请先运行 **Build.cmd** 重新编译。
 
+**离线交付**：[实验报告 PDF](docs/ABC-3V3-实验报告.pdf) · [裁判机启动说明](tools/submission/README.txt)。在已完成 Build.cmd 的 Windows x64 开发机上运行 `powershell -NoProfile -ExecutionPolicy Bypass -File tools\package.ps1`。打包脚本会重新发布参赛程序，首次准备时下载并校验 .NET 8 运行时。提交 `artifacts/ABC-3V3-Submit-Win64.zip`，完整解压后将 `ABC-Team/bots` 加入比赛平台，仅启动 **ABC** 整队。包内有源码、PDF 与逐场成绩，不附练习裁判或陪练。
+
 **先看比赛**：下载后双击 [第一场回放.html](docs/第一场回放.html)。用 Edge 或 Chrome 打开，青色是 ABC，橙色是本地陪练。空格暂停，方向键逐回合查看。单独转发这个 HTML 也能看，无需安装开发环境。
 
 **自己打一场**：Windows 10/11 x64，先完整解压项目，在项目根目录双击 **Start.cmd**。第一次从 GitHub 获取源码时需联网下载 .NET 8 SDK、Java 17、官方服务器与 NuGet 包，之后的本地练习只连接本机。等命令窗口生成成绩后，浏览器自动打开本场回放。比赛先由官方裁判跑完，再播放记录。每次运行都会覆盖 artifacts/replay.html 和 artifacts/last.json，想保留就先另存。

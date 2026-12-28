@@ -1,4 +1,92 @@
-# ABC 战队 · Robocode Tank Royale 3V3
+# ABC & Neon 战队 · Robocode Tank Royale 3V3
+
+本仓库包含两套 C# / .NET 8 开发的 3V3 坦克战队：
+- **ABC 战队**（仓库原有方案，含可视化回放与免安装体验包）；
+- **Neon 战队**（位于 [`NeonTeam/`](NeonTeam/)，独立重写的新方案，含单变量消融、波检测 MRM 避弹与 5 虚拟炮，实测对 ABC 与内置三强敌综合胜率 **92.5%**）。
+
+> **想直接下载和我们对战？** 往下看 [如何下载并与我们对战](#如何下载并与我们对战) 和 [作业提交说明](#作业提交说明目前老师尚未统一格式)。
+
+---
+
+## Neon 战队（独立新方案，推荐出战）
+
+[`NeonTeam/`](NeonTeam/) 是完全独立设计的 3V3 策略，核心采用 **5 虚拟炮 + GuessFactor、全敌轮扫雷达、开火波检测 + 16 方向 MRM 避弹、预测式防误伤与残局压近**。
+
+### Neon 实测战绩（全新种子 2001–2008 换边，共 80 局）
+
+| 对手 | Neon 战绩 | 局均分 (Neon : 对手) | 净分差 | 跳帧 / 峰值内存 |
+| :--- | :---: | :---: | :---: | :---: |
+| `ABC (balance)` | **15 胜 1 负** | 653.6 : 263.0 | **+6249** | 0 / 72.2 MiB |
+| `彗星 Comet` | **16 胜 0 负** | 796.1 : 112.4 | **+10939** | 0 / 71.6 MiB |
+| `虎鲸 Orca` | **16 胜 0 负** | 772.5 : 122.2 | **+10405** | 0 / 70.3 MiB |
+| `强冲 Rush` | **14 胜 2 负** | 734.6 : 316.6 | **+6689** | 0 / 71.8 MiB |
+| `风筝 Kite` | **13 胜 3 负** | 638.8 : 294.0 | **+5516** | 0 / 72.1 MiB |
+| **合计** | **74 胜 6 负 (92.5%)** | — | **+39798** | **0 / ≤72.2 MiB** |
+
+详细设计与实验日志（含 `v0→v5` 消融 CSV、留出集 32 局对阵 ABC `26胜6负`）见 [`NeonTeam/README.md`](NeonTeam/README.md) 与 [`NeonTeam/logs/`](NeonTeam/logs/)。
+
+---
+
+## 如何下载并与我们对战
+
+如果你是其他小组的同学，想下载本仓库的队伍和自己的坦克比一场，有两种方式：
+
+### 方式一：在 Robocode Tank Royale 1.6.0 GUI 里直接对战（推荐）
+
+1. 克隆或下载本仓库后，在仓库根目录运行一次 **`Build.cmd`**（自动准备好本地 .NET 8 环境与依赖）。
+2. 编译 Neon 战队：
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\NeonTeam\build.ps1
+   ```
+3. 打开 **Robocode Tank Royale 1.6.0 GUI** → `Config` → `Bot Root Directories`：
+   - 想打 **Neon**：添加本仓库的 `NeonTeam\bots` 目录，选 **`Neon`** 整队（自动带 `Neon-A/B/C`）；
+   - 想打 **ABC**：添加本仓库的 `bots` 目录，选 **`ABC`** 整队（自动带 `ABC-A/B/C`）。
+4. 加入你自己的 3 辆车，设置 `classic`、`800×600` 直接开战即可。
+
+### 方式二：命令行一键跑换边对照赛
+
+```powershell
+# 让 Neon 对阵仓库内置对手（可选 balance / comet / kite / orca / rush / all）
+powershell -ExecutionPolicy Bypass -File .\NeonTeam\battle.ps1 -Opponent balance -Seeds "2001,2002,2003,2004"
+```
+
+---
+
+## 作业提交说明（目前老师尚未统一格式）
+
+目前课程只明确了**运行平台（Robocode Tank Royale 1.6.0）、3V3 小组对战、离线运行、单车内存 ≤ 200 MiB、不跳帧**，尚未发布最终的提交文件夹/压缩包命名模板。为避免临交作业手忙脚乱，本仓库已准备好**一键生成完全离线自包含提交包**的脚本：
+
+### 1. 一键生成离线提交包
+
+在仓库根目录运行：
+
+```powershell
+# 生成 Neon 战队的离线提交包 -> artifacts\Neon-3V3-Submit-Win64.zip（约 33 MB）
+powershell -ExecutionPolicy Bypass -File .\NeonTeam\package.ps1
+
+# 如需 ABC 战队的离线提交包 -> artifacts\ABC-3V3-Submit-Win64.zip
+powershell -ExecutionPolicy Bypass -File .\tools\package.ps1
+```
+
+### 2. 离线包里包含什么（拿到裁判机就能直接跑）
+
+解压 `Neon-3V3-Submit-Win64.zip` 后得到 `Neon-Team\`，**完全离线、不依赖本机 .NET 8 SDK**：
+- `bots\`：标准 Tank Royale 目录（`Neon`、`Neon-A`、`Neon-B`、`Neon-C`，目录名与 `.json`/`.cmd` 严格一致）；
+- `app\`：已编译发布的 `NeonTeam.dll` 及全部依赖；
+- `runtime\`：随包内置的 `.NET 8.0.34 Windows x64` 运行时（**请勿删除**）；
+- `source\`：核心源码（`Program.cs`、`NeonTeam.csproj`）；
+- `report\`：消融与换边实测 CSV 日志；
+- `README.txt`：给老师/助教的启动步骤说明。
+
+### 3. 到时候怎么按老师要求交？
+
+- **如果老师要“可直接上场评测的压缩包”**：直接提交上面生成的 `Neon-3V3-Submit-Win64.zip`（按老师通知改名即可），裁判机解压后只需把 `Neon-Team\bots` 加进 Tank Royale 的 Bot Root Directories，勾选 `Neon` 整队就能开打。
+- **如果老师只要“源码 + 实验报告”**：提交包里的 `source\` + `report\` 已经整理好，可直接取用或附上完整报告。
+- **如果老师要求统一队名/学号命名**：只需同步修改 `bots/` 下的目录名、`.json` / `.cmd` 文件名以及 `.json` 里的 `name` 和 `teamMembers` 字段，确保目录名与文件名一致即可。
+
+---
+
+## ABC 战队（原版说明与体验包）
 
 我们用 C# 和 .NET 8 写了三辆会互通敌情的坦克。你选对手，ABC-A、B、C 自己找目标、走位和开火。六辆车在本机打完一场，浏览器就会打开回放。
 

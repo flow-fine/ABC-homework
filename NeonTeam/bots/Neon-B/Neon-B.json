@@ -1,0 +1,8 @@
+{
+  "name": "Neon-B",
+  "version": "1.0",
+  "authors": ["Neon"],
+  "description": "3V3 autonomous tank team",
+  "platform": ".NET 8",
+  "programmingLang": "C#"
+}

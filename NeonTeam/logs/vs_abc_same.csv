@@ -1,0 +1,17 @@
+﻿teamA,argA,teamB,argB,seed,swap,scoreA,scoreB,bulA,bulB,surA,surB,turns,skipA,skipB,memA_MiB,memB_MiB
+Neon,full,ABC,balance,101,False,569,327,217,164,300,150,815,0,0,72.3,72.4
+Neon,full,ABC,balance,101,True,659,298,257,187,350,100,802,0,0,72.5,72.2
+Neon,full,ABC,balance,202,False,767,75,208,75,450,0,500,0,0,66.9,71.3
+Neon,full,ABC,balance,202,True,787,132,231,132,450,0,631,0,0,67.8,72.1
+Neon,full,ABC,balance,303,False,823,135,261,135,450,0,561,0,0,67.0,71.9
+Neon,full,ABC,balance,303,True,807,77,252,77,450,0,483,0,0,67.6,71.9
+Neon,full,ABC,balance,404,False,491,466,206,230,250,200,814,0,0,72.1,72.6
+Neon,full,ABC,balance,404,True,803,133,248,133,450,0,511,0,0,67.3,71.6
+Neon,full,ABC,balance,505,False,687,318,243,208,350,100,544,0,0,67.2,72.2
+Neon,full,ABC,balance,505,True,691,192,204,135,400,50,691,0,0,67.7,72.1
+Neon,full,ABC,balance,606,False,688,196,215,138,400,50,626,0,0,67.6,72.4
+Neon,full,ABC,balance,606,True,813,148,254,148,450,0,613,0,0,67.8,72.0
+Neon,full,ABC,balance,707,False,525,429,213,187,250,200,767,0,0,71.7,72.3
+Neon,full,ABC,balance,707,True,623,304,195,189,350,100,714,0,0,71.6,72.3
+Neon,full,ABC,balance,808,False,761,152,198,152,450,0,902,0,0,68.4,72.6
+Neon,full,ABC,balance,808,True,597,378,238,227,300,150,786,0,0,71.9,71.7

@@ -1,0 +1,8 @@
+﻿{
+  "name": "Helium-C",
+  "version": "1.0",
+  "authors": ["Helium"],
+  "description": "Helium 3V3 autonomous tank team",
+  "platform": ".NET 8",
+  "programmingLang": "C#"
+}

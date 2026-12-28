@@ -1,14 +1,31 @@
-# ABC & Neon 战队 · Robocode Tank Royale 3V3
+# ABC / Neon / Helium 战队 · Robocode Tank Royale 3V3
 
-本仓库包含两套 C# / .NET 8 开发的 3V3 坦克战队：
-- **ABC 战队**（仓库原有方案，含可视化回放与免安装体验包）；
-- **Neon 战队**（位于 [`NeonTeam/`](NeonTeam/)，独立重写的新方案，含单变量消融、波检测 MRM 避弹与 5 虚拟炮，实测对 ABC 与内置三强敌综合胜率 **92.5%**）。
+本仓库包含三套 C# / .NET 8 开发的 3V3 坦克战队：
+- **Helium 战队**（位于 [`HeliumTeam/`](HeliumTeam/)，最新独立盲测版，专为 `800×600`、`1000×800`、`1200×900` 多地图自适应优化，中大图表现最强）；
+- **Neon 战队**（位于 [`NeonTeam/`](NeonTeam/)，独立重写版，`800×600` 标准图表现极强）；
+- **ABC 战队**（仓库原有方案，含可视化回放与免安装体验包）。
 
 > **想直接下载和我们对战？** 往下看 [如何下载并与我们对战](#如何下载并与我们对战) 和 [作业提交说明](#作业提交说明目前老师尚未统一格式)。
 
 ---
 
-## Neon 战队（独立新方案，推荐出战）
+## Helium 战队（多地图盲测版，综合推荐）
+
+[`HeliumTeam/`](HeliumTeam/) 是按盲测规则独立开发的最新版本，支持地图尺寸自适应、20 方向开火波 MRM 避弹、5 虚拟炮 + GuessFactor 与反贴脸拦截。
+
+### Helium 三地图实测战绩（每图 8 局换边，全程 0 skip，内存 ≤ 73.3 MiB）
+
+| 对手 | `800×600` | `1000×800` | `1200×900` | 合计 |
+| :--- | :---: | :---: | :---: | :---: |
+| `ABC (balance)` | 6胜 2负 (+2,516) | **8胜 0负** (+3,271) | 5胜 3负 (+2,633) | **19胜 5负** |
+| `Neon (full)` | 3胜 5负 (-482) | **6胜 2负** (+739) | **5胜 3负** (+157) | **14胜 10负** |
+| 留出强敌 `Vanguard` | 7胜 1负 (+4,233) | **8胜 0负** (+3,915) | **8胜 0负** (+5,349) | **23胜 1负** |
+
+详细说明、研发日志与逐场 CSV 见 [`HeliumTeam/README.md`](HeliumTeam/README.md) 与 [`HeliumTeam/PROGRESS.md`](HeliumTeam/PROGRESS.md)。
+
+---
+
+## Neon 战队（800×600 强力版）
 
 [`NeonTeam/`](NeonTeam/) 是完全独立设计的 3V3 策略，核心采用 **5 虚拟炮 + GuessFactor、全敌轮扫雷达、开火波检测 + 16 方向 MRM 避弹、预测式防误伤与残局压近**。
 
@@ -34,18 +51,26 @@
 ### 方式一：在 Robocode Tank Royale 1.6.0 GUI 里直接对战（推荐）
 
 1. 克隆或下载本仓库后，在仓库根目录运行一次 **`Build.cmd`**（自动准备好本地 .NET 8 环境与依赖）。
-2. 编译 Neon 战队：
+2. 编译想挑战的战队：
    ```powershell
+   # 编译 Helium（多地图综合版）
+   powershell -ExecutionPolicy Bypass -File .\HeliumTeam\build.ps1
+
+   # 编译 Neon（800x600 标准图版）
    powershell -ExecutionPolicy Bypass -File .\NeonTeam\build.ps1
    ```
 3. 打开 **Robocode Tank Royale 1.6.0 GUI** → `Config` → `Bot Root Directories`：
-   - 想打 **Neon**：添加本仓库的 `NeonTeam\bots` 目录，选 **`Neon`** 整队（自动带 `Neon-A/B/C`）；
-   - 想打 **ABC**：添加本仓库的 `bots` 目录，选 **`ABC`** 整队（自动带 `ABC-A/B/C`）。
-4. 加入你自己的 3 辆车，设置 `classic`、`800×600` 直接开战即可。
+   - 想打 **Helium**：添加 `HeliumTeam\bots`，选 **`Helium`** 整队（自动带 `Helium-A/B/C`）；
+   - 想打 **Neon**：添加 `NeonTeam\bots`，选 **`Neon`** 整队（自动带 `Neon-A/B/C`）；
+   - 想打 **ABC**：添加 `bots`，选 **`ABC`** 整队（自动带 `ABC-A/B/C`）。
+4. 加入你自己的 3 辆车，设置 `classic`、`800×600`（或 `1000×800` / `1200×900`）直接开战即可。
 
 ### 方式二：命令行一键跑换边对照赛
 
 ```powershell
+# 让 Helium 在指定地图对阵 ABC / Neon / 陪练（可选 balance / neon / vanguard / comet / kite / orca）
+powershell -ExecutionPolicy Bypass -File .\HeliumTeam\battle.ps1 -Opponent balance -Map 1000x800 -Seeds "6001,6002"
+
 # 让 Neon 对阵仓库内置对手（可选 balance / comet / kite / orca / rush / all）
 powershell -ExecutionPolicy Bypass -File .\NeonTeam\battle.ps1 -Opponent balance -Seeds "2001,2002,2003,2004"
 ```
@@ -61,6 +86,9 @@ powershell -ExecutionPolicy Bypass -File .\NeonTeam\battle.ps1 -Opponent balance
 在仓库根目录运行：
 
 ```powershell
+# 生成 Helium 战队的离线提交包 -> artifacts\Helium-3V3-Submit-Win64.zip（约 33 MB，推荐多地图）
+powershell -ExecutionPolicy Bypass -File .\HeliumTeam\package.ps1
+
 # 生成 Neon 战队的离线提交包 -> artifacts\Neon-3V3-Submit-Win64.zip（约 33 MB）
 powershell -ExecutionPolicy Bypass -File .\NeonTeam\package.ps1
 

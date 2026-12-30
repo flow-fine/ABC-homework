@@ -1,0 +1,7 @@
+{
+  "name": "Challenger",
+  "version": "0.2.8",
+  "authors": ["Challenger"],
+  "description": "Challenger 3v3 coordinated tank team",
+  "teamMembers": ["ChallengerAegis", "ChallengerLancer", "ChallengerOracle"]
+}

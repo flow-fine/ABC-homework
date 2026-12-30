@@ -1,0 +1,337 @@
+{
+  "label": "v020_Focus_800x600",
+  "startedAt": "2026-12-29T10:43:14.040773200Z",
+  "gameType": "custom",
+  "arenaWidth": 800,
+  "arenaHeight": 600,
+  "tps": 60,
+  "numberOfRounds": 1,
+  "bootDirs": [
+    "D:/新C/结课任务/ChallengerTeam/dist/Challenger3V3/ChallengerTeam",
+    "D:/新C/结课任务/ChallengerTeam/sparring/Focus3V3/FocusTeam"
+  ],
+  "serverHandshake": {
+    "sessionId": "p2adu3UNQBi9PUNFy57mXQ",
+    "name": "Robocode Tank Royale server",
+    "variant": "Tank Royale",
+    "version": "1.6.0",
+    "behaviorVersion": 2,
+    "gameTypes": [
+      "classic",
+      "custom",
+      "melee",
+      "1v1"
+    ],
+    "features": {
+      "debugMode": false,
+      "breakpointMode": false
+    },
+    "type": "ServerHandshake"
+  },
+  "bots": [
+    {
+      "name": "ChallengerOracle",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52364,
+      "sessionId": "2TFslSESRxWCNTYL2nIS3A"
+    },
+    {
+      "name": "SparringFocus2",
+      "teamName": "Focus",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52367,
+      "sessionId": "kweHvZ0cShiq5HCF9x/cYg"
+    },
+    {
+      "name": "ChallengerAegis",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52362,
+      "sessionId": "cLGV/w1HRfm2VSsyCzusiw"
+    },
+    {
+      "name": "SparringFocus1",
+      "teamName": "Focus",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52366,
+      "sessionId": "87jCkbjZRZ2woweC0YVHvQ"
+    },
+    {
+      "name": "SparringFocus3",
+      "teamName": "Focus",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52365,
+      "sessionId": "da9GAOylQ7u74hxWefKINA"
+    },
+    {
+      "name": "ChallengerLancer",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52363,
+      "sessionId": "R5Mw8LFJSRSWDtnO6O7CrA"
+    }
+  ],
+  "finished": true,
+  "participants": [
+    {
+      "id": 1,
+      "sessionId": "2TFslSESRxWCNTYL2nIS3A",
+      "name": "ChallengerOracle",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 2,
+      "sessionId": "87jCkbjZRZ2woweC0YVHvQ",
+      "name": "SparringFocus1",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Focus)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Focus",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 3,
+      "sessionId": "R5Mw8LFJSRSWDtnO6O7CrA",
+      "name": "ChallengerLancer",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 4,
+      "sessionId": "cLGV/w1HRfm2VSsyCzusiw",
+      "name": "ChallengerAegis",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 5,
+      "sessionId": "da9GAOylQ7u74hxWefKINA",
+      "name": "SparringFocus3",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Focus)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Focus",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 6,
+      "sessionId": "kweHvZ0cShiq5HCF9x/cYg",
+      "name": "SparringFocus2",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Focus)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Focus",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    }
+  ],
+  "roundEndedEvents": [
+    {
+      "roundNumber": 1,
+      "turnNumber": 414,
+      "results": [
+        {
+          "id": 1,
+          "name": "Challenger",
+          "isTeam": true,
+          "version": "0.2.0",
+          "rank": 1,
+          "survival": 400,
+          "lastSurvivorBonus": 60,
+          "bulletDamage": 242,
+          "bulletKillBonus": 17,
+          "ramDamage": 20,
+          "ramKillBonus": 0,
+          "totalScore": 739,
+          "firstPlaces": 1,
+          "secondPlaces": 1,
+          "thirdPlaces": 1
+        },
+        {
+          "id": 2,
+          "name": "Focus",
+          "isTeam": true,
+          "version": "0.1.0",
+          "rank": 2,
+          "survival": 50,
+          "lastSurvivorBonus": 0,
+          "bulletDamage": 126,
+          "bulletKillBonus": 15,
+          "ramDamage": 49,
+          "ramKillBonus": 0,
+          "totalScore": 241,
+          "firstPlaces": 0,
+          "secondPlaces": 0,
+          "thirdPlaces": 0
+        }
+      ],
+      "type": "RoundEndedEventForObserver"
+    }
+  ],
+  "final": {
+    "numberOfRounds": 1,
+    "results": [
+      {
+        "id": 1,
+        "name": "Challenger",
+        "isTeam": true,
+        "version": "0.2.0",
+        "rank": 1,
+        "survival": 400,
+        "lastSurvivorBonus": 60,
+        "bulletDamage": 242,
+        "bulletKillBonus": 17,
+        "ramDamage": 20,
+        "ramKillBonus": 0,
+        "totalScore": 739,
+        "firstPlaces": 1,
+        "secondPlaces": 1,
+        "thirdPlaces": 1
+      },
+      {
+        "id": 2,
+        "name": "Focus",
+        "isTeam": true,
+        "version": "0.1.0",
+        "rank": 2,
+        "survival": 50,
+        "lastSurvivorBonus": 0,
+        "bulletDamage": 126,
+        "bulletKillBonus": 15,
+        "ramDamage": 49,
+        "ramKillBonus": 0,
+        "totalScore": 241,
+        "firstPlaces": 0,
+        "secondPlaces": 0,
+        "thirdPlaces": 0
+      }
+    ],
+    "type": "GameEndedEventForObserver"
+  },
+  "skippedTurns": 0,
+  "skippedTurnEventsPresent": false,
+  "skippedByBot": {},
+  "maxTurnSeen": 414,
+  "peakWorkingSetBytesByBotDir": {
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerOracle": 24363008,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerLancer": 24285184,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerAegis": 24186880,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Focus3V3\\SparringFocus2": 24190976,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Focus3V3\\SparringFocus1": 24371200,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Focus3V3\\SparringFocus3": 24141824
+  },
+  "maxPeakWorkingSetBytes": 24371200,
+  "durationMs": 9517
+}

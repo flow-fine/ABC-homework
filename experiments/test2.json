@@ -1,0 +1,15 @@
+{
+  "label": "test2",
+  "startedAt": "2026-12-29T09:59:03.717931900Z",
+  "gameType": "custom",
+  "arenaWidth": 800,
+  "arenaHeight": 600,
+  "tps": 30,
+  "numberOfRounds": 1,
+  "bootDirs": [
+    "D:/新C/结课任务/ChallengerTeam/dist/Challenger3V3/ChallengerTeam",
+    "D:/新C/结课任务/ChallengerTeam/sparring/Sparring3V3/SparringTeam"
+  ],
+  "finished": false,
+  "error": "java.io.UncheckedIOException: java.io.IOException: Unable to establish loopback connection"
+}

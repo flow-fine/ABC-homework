@@ -1,0 +1,7 @@
+{
+  "name": "Sparring",
+  "version": "0.2.0",
+  "authors": ["Sparring"],
+  "description": "Sparring sparring team",
+  "teamMembers": ["SparringAlpha", "SparringBeta", "SparringGamma"]
+}

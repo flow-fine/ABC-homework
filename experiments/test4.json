@@ -1,0 +1,33 @@
+{
+  "label": "test4",
+  "startedAt": "2026-12-29T10:09:16.173114200Z",
+  "gameType": "custom",
+  "arenaWidth": 800,
+  "arenaHeight": 600,
+  "tps": 60,
+  "numberOfRounds": 1,
+  "bootDirs": [
+    "/d/新C/结课任务/ChallengerTeam/dist/Challenger3V3/ChallengerTeam",
+    "/d/新C/结课任务/ChallengerTeam/sparring/Sparring3V3/SparringTeam"
+  ],
+  "serverHandshake": {
+    "sessionId": "csZWDkR+QqGbTodFHaZKaA",
+    "name": "Robocode Tank Royale server",
+    "variant": "Tank Royale",
+    "version": "1.6.0",
+    "behaviorVersion": 2,
+    "gameTypes": [
+      "classic",
+      "custom",
+      "melee",
+      "1v1"
+    ],
+    "features": {
+      "debugMode": false,
+      "breakpointMode": false
+    },
+    "type": "ServerHandshake"
+  },
+  "finished": false,
+  "error": "java.lang.IllegalStateException: only 0/6 bots connected"
+}

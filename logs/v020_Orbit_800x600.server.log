@@ -1,0 +1,35 @@
+[1m[38;5;21m              ___________[0m
+[1m[38;5;21m             /           |[0m[1m[38;5;102m[[[]========((()[0m
+[1m[38;5;21m   _________|____________|___________[0m
+[1m[38;5;102m _[0m[1m[38;5;21m/[0m[1m[38;5;102m_[0m[1m[38;5;21m________________________________[0m[1m[38;5;102m_[0m[1m[38;5;21m\[0m[1m[38;5;102m_[0m
+[1m[38;5;102m/ _ ) ___  ___  ___  ___  ___  ___ / ,_|[0m
+[1m[38;5;102m\_\_\/ _ \| __)/ _ \/ __// _ \| _ \\__|[0m
+[1m[38;5;102m     \___/|___)\___/\___|\___/|___/[0m
+
+[1m[32m          Robocode Tank Royale[0m
+
+Robocode Tank Royale Server 1.6.0
+2026-12-29 18:42:43.744 [32m[INFO][39m Server secrets: [31mDISABLED[39m
+2026-12-29 18:42:43.767 [32m[INFO][39m Starting server on port 8054 with supporting game type(s): classic, custom, melee, 1v1
+2026-12-29 18:42:44.068 [32m[INFO][39m Controller joined: ChallengerEval 1.0
+2026-12-29 18:42:44.704 [32m[INFO][39m Bot joined: ChallengerOracle 0.2.0
+2026-12-29 18:42:44.705 [32m[INFO][39m Bot joined: ChallengerAegis 0.2.0
+2026-12-29 18:42:44.705 [32m[INFO][39m Bot joined: ChallengerLancer 0.2.0
+2026-12-29 18:42:44.730 [32m[INFO][39m Bot joined: SparringOrbiter1 0.1.0
+2026-12-29 18:42:44.731 [32m[INFO][39m Bot joined: SparringOrbiter2 0.1.0
+2026-12-29 18:42:44.731 [32m[INFO][39m Bot joined: SparringOrbiter3 0.1.0
+2026-12-29 18:42:44.747 [32m[INFO][39m Bot ready: SparringOrbiter2 0.1.0
+2026-12-29 18:42:44.747 [32m[INFO][39m Bot ready: SparringOrbiter3 0.1.0
+2026-12-29 18:42:44.748 [32m[INFO][39m Bot ready: ChallengerOracle 0.2.0
+2026-12-29 18:42:44.748 [32m[INFO][39m Bot ready: SparringOrbiter1 0.1.0
+2026-12-29 18:42:44.748 [32m[INFO][39m Bot ready: ChallengerLancer 0.2.0
+2026-12-29 18:42:44.748 [32m[INFO][39m Bot ready: ChallengerAegis 0.2.0
+2026-12-29 18:42:44.748 [32m[INFO][39m Starting game
+2026-12-29 18:42:48.911 [32m[INFO][39m Game ended
+2026-12-29 18:42:50.303 [32m[INFO][39m Controller left: ChallengerEval 1.0
+2026-12-29 18:42:50.344 [32m[INFO][39m Bot left: ChallengerAegis 0.2.0
+2026-12-29 18:42:50.345 [32m[INFO][39m Bot left: ChallengerOracle 0.2.0
+2026-12-29 18:42:50.346 [32m[INFO][39m Bot left: SparringOrbiter1 0.1.0
+2026-12-29 18:42:50.346 [32m[INFO][39m Bot left: SparringOrbiter3 0.1.0
+2026-12-29 18:42:50.346 [32m[INFO][39m Bot left: ChallengerLancer 0.2.0
+2026-12-29 18:42:50.346 [32m[INFO][39m Bot left: SparringOrbiter2 0.1.0

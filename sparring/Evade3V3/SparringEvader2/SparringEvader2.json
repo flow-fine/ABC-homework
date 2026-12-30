@@ -1,0 +1,10 @@
+{
+  "name": "SparringEvader2",
+  "base": "SparringEvader2",
+  "version": "0.1.0",
+  "authors": ["ChallengerSparring"],
+  "description": "Sparring opponent SparringEvader2",
+  "platform": "Java 17",
+  "programmingLang": "Java",
+  "gameTypes": ["custom", "melee", "1v1", "classic"]
+}

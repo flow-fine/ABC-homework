@@ -1,0 +1,10 @@
+{
+  "name": "ChallengerOracle",
+  "base": "ChallengerOracle",
+  "version": "0.2.8",
+  "authors": ["Challenger"],
+  "description": "Challenger 3v3 team bot (ChallengerOracle)",
+  "platform": "Java 17",
+  "programmingLang": "Java",
+  "gameTypes": ["custom", "melee", "1v1", "classic"]
+}

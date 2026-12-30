@@ -1,0 +1,36 @@
+ERROR: Bot directory: D:/d/��C/�������/ChallengerTeam/dist/Challenger3V3/ChallengerTeam
+java.lang.Exception: Bot directory not found
+	at dev.robocode.tankroyale.booter.process.BotBooter.isValidBotDirectory(BotBooter.kt:181)
+	at dev.robocode.tankroyale.booter.process.BotBooter.boot(BotBooter.kt:40)
+	at dev.robocode.tankroyale.booter.process.ProcessManager.createBotProcess(ProcessManager.kt:40)
+	at dev.robocode.tankroyale.booter.commands.BootCommand.bootInitialBots(BootCommand.kt:76)
+	at dev.robocode.tankroyale.booter.commands.BootCommand.boot(BootCommand.kt:20)
+	at dev.robocode.tankroyale.booter.cli.BootCli.run(BootCli.kt:32)
+	at com.github.ajalt.clikt.core.CoreCliktCommandKt.parse(CoreCliktCommand.kt:107)
+	at com.github.ajalt.clikt.core.CoreCliktCommandKt.main(CoreCliktCommand.kt:78)
+	at com.github.ajalt.clikt.core.CoreCliktCommandKt.main(CoreCliktCommand.kt:90)
+	at dev.robocode.tankroyale.booter.MainKt.main(Main.kt:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at challenger.Launcher.main(Launcher.java:35)
+
+ERROR: Bot directory: D:/d/��C/�������/ChallengerTeam/sparring/Sparring3V3/SparringTeam
+java.lang.Exception: Bot directory not found
+	at dev.robocode.tankroyale.booter.process.BotBooter.isValidBotDirectory(BotBooter.kt:181)
+	at dev.robocode.tankroyale.booter.process.BotBooter.boot(BotBooter.kt:40)
+	at dev.robocode.tankroyale.booter.process.ProcessManager.createBotProcess(ProcessManager.kt:40)
+	at dev.robocode.tankroyale.booter.commands.BootCommand.bootInitialBots(BootCommand.kt:76)
+	at dev.robocode.tankroyale.booter.commands.BootCommand.boot(BootCommand.kt:20)
+	at dev.robocode.tankroyale.booter.cli.BootCli.run(BootCli.kt:32)
+	at com.github.ajalt.clikt.core.CoreCliktCommandKt.parse(CoreCliktCommand.kt:107)
+	at com.github.ajalt.clikt.core.CoreCliktCommandKt.main(CoreCliktCommand.kt:78)
+	at com.github.ajalt.clikt.core.CoreCliktCommandKt.main(CoreCliktCommand.kt:90)
+	at dev.robocode.tankroyale.booter.MainKt.main(Main.kt:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at challenger.Launcher.main(Launcher.java:35)
+

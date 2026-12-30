@@ -1,0 +1,10 @@
+{
+  "name": "ChallengerLancer",
+  "base": "ChallengerLancer",
+  "version": "0.2.8",
+  "authors": ["Challenger"],
+  "description": "Challenger 3v3 team bot (ChallengerLancer)",
+  "platform": "Java 17",
+  "programmingLang": "Java",
+  "gameTypes": ["custom", "melee", "1v1", "classic"]
+}

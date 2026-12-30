@@ -1,0 +1,337 @@
+{
+  "label": "v020_Rush_800x600",
+  "startedAt": "2026-12-29T10:42:32.529959300Z",
+  "gameType": "custom",
+  "arenaWidth": 800,
+  "arenaHeight": 600,
+  "tps": 60,
+  "numberOfRounds": 1,
+  "bootDirs": [
+    "D:/新C/结课任务/ChallengerTeam/dist/Challenger3V3/ChallengerTeam",
+    "D:/新C/结课任务/ChallengerTeam/sparring/Rush3V3/RushTeam"
+  ],
+  "serverHandshake": {
+    "sessionId": "BZ340XJNQbK3ukDWnH45HA",
+    "name": "Robocode Tank Royale server",
+    "variant": "Tank Royale",
+    "version": "1.6.0",
+    "behaviorVersion": 2,
+    "gameTypes": [
+      "classic",
+      "custom",
+      "melee",
+      "1v1"
+    ],
+    "features": {
+      "debugMode": false,
+      "breakpointMode": false
+    },
+    "type": "ServerHandshake"
+  },
+  "bots": [
+    {
+      "name": "ChallengerOracle",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 56008,
+      "sessionId": "6/LXHnZVTD+2nVV98y5z1Q"
+    },
+    {
+      "name": "SparringRusher1",
+      "teamName": "Rush",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 56011,
+      "sessionId": "ERoLqOF5ScyQHufesD2Oww"
+    },
+    {
+      "name": "ChallengerLancer",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 56006,
+      "sessionId": "9FQI72jcRJSJl/sPGZPBHg"
+    },
+    {
+      "name": "SparringRusher3",
+      "teamName": "Rush",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 56010,
+      "sessionId": "3K1F0gruSJCckwcLqzKvQg"
+    },
+    {
+      "name": "SparringRusher2",
+      "teamName": "Rush",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 56009,
+      "sessionId": "CF9uO15UQZudJ36d+9xuBQ"
+    },
+    {
+      "name": "ChallengerAegis",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 56007,
+      "sessionId": "KUPGK2zBSMatIkhmu3Ce1w"
+    }
+  ],
+  "finished": true,
+  "participants": [
+    {
+      "id": 1,
+      "sessionId": "3K1F0gruSJCckwcLqzKvQg",
+      "name": "SparringRusher3",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Rusher)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Rush",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 2,
+      "sessionId": "6/LXHnZVTD+2nVV98y5z1Q",
+      "name": "ChallengerOracle",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 3,
+      "sessionId": "9FQI72jcRJSJl/sPGZPBHg",
+      "name": "ChallengerLancer",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 4,
+      "sessionId": "CF9uO15UQZudJ36d+9xuBQ",
+      "name": "SparringRusher2",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Rusher)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Rush",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 5,
+      "sessionId": "ERoLqOF5ScyQHufesD2Oww",
+      "name": "SparringRusher1",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Rusher)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Rush",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 6,
+      "sessionId": "KUPGK2zBSMatIkhmu3Ce1w",
+      "name": "ChallengerAegis",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    }
+  ],
+  "roundEndedEvents": [
+    {
+      "roundNumber": 1,
+      "turnNumber": 454,
+      "results": [
+        {
+          "id": 2,
+          "name": "Rush",
+          "isTeam": true,
+          "version": "0.1.0",
+          "rank": 1,
+          "survival": 300,
+          "lastSurvivorBonus": 0,
+          "bulletDamage": 301,
+          "bulletKillBonus": 43,
+          "ramDamage": 119,
+          "ramKillBonus": 0,
+          "totalScore": 763,
+          "firstPlaces": 0,
+          "secondPlaces": 1,
+          "thirdPlaces": 1
+        },
+        {
+          "id": 1,
+          "name": "Challenger",
+          "isTeam": true,
+          "version": "0.2.0",
+          "rank": 2,
+          "survival": 150,
+          "lastSurvivorBonus": 30,
+          "bulletDamage": 318,
+          "bulletKillBonus": 38,
+          "ramDamage": 74,
+          "ramKillBonus": 0,
+          "totalScore": 611,
+          "firstPlaces": 1,
+          "secondPlaces": 0,
+          "thirdPlaces": 0
+        }
+      ],
+      "type": "RoundEndedEventForObserver"
+    }
+  ],
+  "final": {
+    "numberOfRounds": 1,
+    "results": [
+      {
+        "id": 2,
+        "name": "Rush",
+        "isTeam": true,
+        "version": "0.1.0",
+        "rank": 1,
+        "survival": 300,
+        "lastSurvivorBonus": 0,
+        "bulletDamage": 301,
+        "bulletKillBonus": 43,
+        "ramDamage": 119,
+        "ramKillBonus": 0,
+        "totalScore": 763,
+        "firstPlaces": 0,
+        "secondPlaces": 1,
+        "thirdPlaces": 1
+      },
+      {
+        "id": 1,
+        "name": "Challenger",
+        "isTeam": true,
+        "version": "0.2.0",
+        "rank": 2,
+        "survival": 150,
+        "lastSurvivorBonus": 30,
+        "bulletDamage": 318,
+        "bulletKillBonus": 38,
+        "ramDamage": 74,
+        "ramKillBonus": 0,
+        "totalScore": 611,
+        "firstPlaces": 1,
+        "secondPlaces": 0,
+        "thirdPlaces": 0
+      }
+    ],
+    "type": "GameEndedEventForObserver"
+  },
+  "skippedTurns": 0,
+  "skippedTurnEventsPresent": false,
+  "skippedByBot": {},
+  "maxTurnSeen": 454,
+  "peakWorkingSetBytesByBotDir": {
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerOracle": 24326144,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerLancer": 24297472,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerAegis": 24346624,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Rush3V3\\SparringRusher2": 24391680,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Rush3V3\\SparringRusher1": 24313856,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Rush3V3\\SparringRusher3": 24326144
+  },
+  "maxPeakWorkingSetBytes": 24391680,
+  "durationMs": 10246
+}

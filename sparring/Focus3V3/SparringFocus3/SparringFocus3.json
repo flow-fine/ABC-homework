@@ -1,0 +1,10 @@
+{
+  "name": "SparringFocus3",
+  "base": "SparringFocus3",
+  "version": "0.1.0",
+  "authors": ["ChallengerSparring"],
+  "description": "Sparring opponent SparringFocus3",
+  "platform": "Java 17",
+  "programmingLang": "Java",
+  "gameTypes": ["custom", "melee", "1v1", "classic"]
+}

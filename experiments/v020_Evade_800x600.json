@@ -1,0 +1,337 @@
+{
+  "label": "v020_Evade_800x600",
+  "startedAt": "2026-12-29T10:43:24.344825600Z",
+  "gameType": "custom",
+  "arenaWidth": 800,
+  "arenaHeight": 600,
+  "tps": 60,
+  "numberOfRounds": 1,
+  "bootDirs": [
+    "D:/新C/结课任务/ChallengerTeam/dist/Challenger3V3/ChallengerTeam",
+    "D:/新C/结课任务/ChallengerTeam/sparring/Evade3V3/EvadeTeam"
+  ],
+  "serverHandshake": {
+    "sessionId": "rrS7oA8dR+ih9bYgkcAFYg",
+    "name": "Robocode Tank Royale server",
+    "variant": "Tank Royale",
+    "version": "1.6.0",
+    "behaviorVersion": 2,
+    "gameTypes": [
+      "classic",
+      "custom",
+      "melee",
+      "1v1"
+    ],
+    "features": {
+      "debugMode": false,
+      "breakpointMode": false
+    },
+    "type": "ServerHandshake"
+  },
+  "bots": [
+    {
+      "name": "ChallengerOracle",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52401,
+      "sessionId": "y0QBWpTfTfWb1iUyrqmt7A"
+    },
+    {
+      "name": "SparringEvader1",
+      "teamName": "Evade",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52403,
+      "sessionId": "mbDOIrs1QkKnU9YMAtrgCg"
+    },
+    {
+      "name": "ChallengerLancer",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52399,
+      "sessionId": "T68zU1BORvqx61GgW9Wf7g"
+    },
+    {
+      "name": "SparringEvader2",
+      "teamName": "Evade",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52404,
+      "sessionId": "5CaIxeWDSnaE5FZwzCNP8g"
+    },
+    {
+      "name": "SparringEvader3",
+      "teamName": "Evade",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52402,
+      "sessionId": "1B9jdMxPSH+NKGaZniyqlQ"
+    },
+    {
+      "name": "ChallengerAegis",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52400,
+      "sessionId": "Uon0YhYrT8ytcYZYz9z91w"
+    }
+  ],
+  "finished": true,
+  "participants": [
+    {
+      "id": 1,
+      "sessionId": "1B9jdMxPSH+NKGaZniyqlQ",
+      "name": "SparringEvader3",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Evader)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Evade",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 2,
+      "sessionId": "5CaIxeWDSnaE5FZwzCNP8g",
+      "name": "SparringEvader2",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Evader)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Evade",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 3,
+      "sessionId": "T68zU1BORvqx61GgW9Wf7g",
+      "name": "ChallengerLancer",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 4,
+      "sessionId": "Uon0YhYrT8ytcYZYz9z91w",
+      "name": "ChallengerAegis",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 5,
+      "sessionId": "mbDOIrs1QkKnU9YMAtrgCg",
+      "name": "SparringEvader1",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Evader)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Evade",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 6,
+      "sessionId": "y0QBWpTfTfWb1iUyrqmt7A",
+      "name": "ChallengerOracle",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    }
+  ],
+  "roundEndedEvents": [
+    {
+      "roundNumber": 1,
+      "turnNumber": 659,
+      "results": [
+        {
+          "id": 1,
+          "name": "Challenger",
+          "isTeam": true,
+          "version": "0.2.0",
+          "rank": 1,
+          "survival": 350,
+          "lastSurvivorBonus": 60,
+          "bulletDamage": 269,
+          "bulletKillBonus": 35,
+          "ramDamage": 56,
+          "ramKillBonus": 0,
+          "totalScore": 771,
+          "firstPlaces": 1,
+          "secondPlaces": 1,
+          "thirdPlaces": 0
+        },
+        {
+          "id": 2,
+          "name": "Evade",
+          "isTeam": true,
+          "version": "0.1.0",
+          "rank": 2,
+          "survival": 100,
+          "lastSurvivorBonus": 0,
+          "bulletDamage": 119,
+          "bulletKillBonus": 6,
+          "ramDamage": 67,
+          "ramKillBonus": 0,
+          "totalScore": 293,
+          "firstPlaces": 0,
+          "secondPlaces": 0,
+          "thirdPlaces": 1
+        }
+      ],
+      "type": "RoundEndedEventForObserver"
+    }
+  ],
+  "final": {
+    "numberOfRounds": 1,
+    "results": [
+      {
+        "id": 1,
+        "name": "Challenger",
+        "isTeam": true,
+        "version": "0.2.0",
+        "rank": 1,
+        "survival": 350,
+        "lastSurvivorBonus": 60,
+        "bulletDamage": 269,
+        "bulletKillBonus": 35,
+        "ramDamage": 56,
+        "ramKillBonus": 0,
+        "totalScore": 771,
+        "firstPlaces": 1,
+        "secondPlaces": 1,
+        "thirdPlaces": 0
+      },
+      {
+        "id": 2,
+        "name": "Evade",
+        "isTeam": true,
+        "version": "0.1.0",
+        "rank": 2,
+        "survival": 100,
+        "lastSurvivorBonus": 0,
+        "bulletDamage": 119,
+        "bulletKillBonus": 6,
+        "ramDamage": 67,
+        "ramKillBonus": 0,
+        "totalScore": 293,
+        "firstPlaces": 0,
+        "secondPlaces": 0,
+        "thirdPlaces": 1
+      }
+    ],
+    "type": "GameEndedEventForObserver"
+  },
+  "skippedTurns": 0,
+  "skippedTurnEventsPresent": false,
+  "skippedByBot": {},
+  "maxTurnSeen": 659,
+  "peakWorkingSetBytesByBotDir": {
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerOracle": 24186880,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerLancer": 24276992,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerAegis": 24178688,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Evade3V3\\SparringEvader2": 24293376,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Evade3V3\\SparringEvader1": 24371200,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Evade3V3\\SparringEvader3": 24174592
+  },
+  "maxPeakWorkingSetBytes": 24371200,
+  "durationMs": 13617
+}

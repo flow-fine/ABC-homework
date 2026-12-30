@@ -1,0 +1,10 @@
+{
+  "name": "SparringBeta",
+  "base": "SparringBeta",
+  "version": "0.2.0",
+  "authors": ["Challenger"],
+  "description": "Sparring sparring bot (SparringBeta)",
+  "platform": "Java 17",
+  "programmingLang": "Java",
+  "gameTypes": ["custom", "melee", "1v1", "classic"]
+}

@@ -1,0 +1,337 @@
+{
+  "label": "v020_Orbit_800x600",
+  "startedAt": "2026-12-29T10:42:43.548058Z",
+  "gameType": "custom",
+  "arenaWidth": 800,
+  "arenaHeight": 600,
+  "tps": 60,
+  "numberOfRounds": 1,
+  "bootDirs": [
+    "D:/新C/结课任务/ChallengerTeam/dist/Challenger3V3/ChallengerTeam",
+    "D:/新C/结课任务/ChallengerTeam/sparring/Orbit3V3/OrbitTeam"
+  ],
+  "serverHandshake": {
+    "sessionId": "g0s69W/DR1Gh2eRO2SVo3w",
+    "name": "Robocode Tank Royale server",
+    "variant": "Tank Royale",
+    "version": "1.6.0",
+    "behaviorVersion": 2,
+    "gameTypes": [
+      "classic",
+      "custom",
+      "melee",
+      "1v1"
+    ],
+    "features": {
+      "debugMode": false,
+      "breakpointMode": false
+    },
+    "type": "ServerHandshake"
+  },
+  "bots": [
+    {
+      "name": "ChallengerLancer",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52243,
+      "sessionId": "bfBThD2ETN+/3ekxV2hMsA"
+    },
+    {
+      "name": "SparringOrbiter2",
+      "teamName": "Orbit",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52247,
+      "sessionId": "63+Zjb+6Ruy+RUzLXSm+XA"
+    },
+    {
+      "name": "ChallengerOracle",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52242,
+      "sessionId": "/lnUQyN/QJS53EGIW8NfGw"
+    },
+    {
+      "name": "SparringOrbiter3",
+      "teamName": "Orbit",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52246,
+      "sessionId": "s4NzqnzdQ8aQwHooOV5Tyw"
+    },
+    {
+      "name": "SparringOrbiter1",
+      "teamName": "Orbit",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52245,
+      "sessionId": "DYzhcHOPTa6ZgUlRUxhU/Q"
+    },
+    {
+      "name": "ChallengerAegis",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52244,
+      "sessionId": "b4YHMwyvQe+Ux6WeAmJc3w"
+    }
+  ],
+  "finished": true,
+  "participants": [
+    {
+      "id": 1,
+      "sessionId": "/lnUQyN/QJS53EGIW8NfGw",
+      "name": "ChallengerOracle",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 2,
+      "sessionId": "63+Zjb+6Ruy+RUzLXSm+XA",
+      "name": "SparringOrbiter2",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Orbiter)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Orbit",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 3,
+      "sessionId": "DYzhcHOPTa6ZgUlRUxhU/Q",
+      "name": "SparringOrbiter1",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Orbiter)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Orbit",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 4,
+      "sessionId": "b4YHMwyvQe+Ux6WeAmJc3w",
+      "name": "ChallengerAegis",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 5,
+      "sessionId": "bfBThD2ETN+/3ekxV2hMsA",
+      "name": "ChallengerLancer",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 6,
+      "sessionId": "s4NzqnzdQ8aQwHooOV5Tyw",
+      "name": "SparringOrbiter3",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Orbiter)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Orbit",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    }
+  ],
+  "roundEndedEvents": [
+    {
+      "roundNumber": 1,
+      "turnNumber": 247,
+      "results": [
+        {
+          "id": 1,
+          "name": "Challenger",
+          "isTeam": true,
+          "version": "0.2.0",
+          "rank": 1,
+          "survival": 450,
+          "lastSurvivorBonus": 90,
+          "bulletDamage": 205,
+          "bulletKillBonus": 19,
+          "ramDamage": 0,
+          "ramKillBonus": 0,
+          "totalScore": 765,
+          "firstPlaces": 1,
+          "secondPlaces": 1,
+          "thirdPlaces": 1
+        },
+        {
+          "id": 2,
+          "name": "Orbit",
+          "isTeam": true,
+          "version": "0.1.0",
+          "rank": 2,
+          "survival": 0,
+          "lastSurvivorBonus": 0,
+          "bulletDamage": 133,
+          "bulletKillBonus": 0,
+          "ramDamage": 131,
+          "ramKillBonus": 0,
+          "totalScore": 264,
+          "firstPlaces": 0,
+          "secondPlaces": 0,
+          "thirdPlaces": 0
+        }
+      ],
+      "type": "RoundEndedEventForObserver"
+    }
+  ],
+  "final": {
+    "numberOfRounds": 1,
+    "results": [
+      {
+        "id": 1,
+        "name": "Challenger",
+        "isTeam": true,
+        "version": "0.2.0",
+        "rank": 1,
+        "survival": 450,
+        "lastSurvivorBonus": 90,
+        "bulletDamage": 205,
+        "bulletKillBonus": 19,
+        "ramDamage": 0,
+        "ramKillBonus": 0,
+        "totalScore": 765,
+        "firstPlaces": 1,
+        "secondPlaces": 1,
+        "thirdPlaces": 1
+      },
+      {
+        "id": 2,
+        "name": "Orbit",
+        "isTeam": true,
+        "version": "0.1.0",
+        "rank": 2,
+        "survival": 0,
+        "lastSurvivorBonus": 0,
+        "bulletDamage": 133,
+        "bulletKillBonus": 0,
+        "ramDamage": 131,
+        "ramKillBonus": 0,
+        "totalScore": 264,
+        "firstPlaces": 0,
+        "secondPlaces": 0,
+        "thirdPlaces": 0
+      }
+    ],
+    "type": "GameEndedEventForObserver"
+  },
+  "skippedTurns": 0,
+  "skippedTurnEventsPresent": false,
+  "skippedByBot": {},
+  "maxTurnSeen": 247,
+  "peakWorkingSetBytesByBotDir": {
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerOracle": 24145920,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerLancer": 24141824,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerAegis": 24350720,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Orbit3V3\\SparringOrbiter2": 24186880,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Orbit3V3\\SparringOrbiter1": 24244224,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Orbit3V3\\SparringOrbiter3": 24334336
+  },
+  "maxPeakWorkingSetBytes": 24350720,
+  "durationMs": 6751
+}

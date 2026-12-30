@@ -1,0 +1,337 @@
+{
+  "label": "v020_Snipe_800x600",
+  "startedAt": "2026-12-29T10:42:51.090313900Z",
+  "gameType": "custom",
+  "arenaWidth": 800,
+  "arenaHeight": 600,
+  "tps": 60,
+  "numberOfRounds": 1,
+  "bootDirs": [
+    "D:/新C/结课任务/ChallengerTeam/dist/Challenger3V3/ChallengerTeam",
+    "D:/新C/结课任务/ChallengerTeam/sparring/Snipe3V3/SnipeTeam"
+  ],
+  "serverHandshake": {
+    "sessionId": "6Zr3uP8UQHiLt7fj1foIhQ",
+    "name": "Robocode Tank Royale server",
+    "variant": "Tank Royale",
+    "version": "1.6.0",
+    "behaviorVersion": 2,
+    "gameTypes": [
+      "classic",
+      "custom",
+      "melee",
+      "1v1"
+    ],
+    "features": {
+      "debugMode": false,
+      "breakpointMode": false
+    },
+    "type": "ServerHandshake"
+  },
+  "bots": [
+    {
+      "name": "ChallengerAegis",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52280,
+      "sessionId": "18yViJSfTwGAxEM6As/9gg"
+    },
+    {
+      "name": "ChallengerLancer",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52282,
+      "sessionId": "/sIuE7VxR2aRV6KPLRhNnw"
+    },
+    {
+      "name": "SparringSniper2",
+      "teamName": "Snipe",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52285,
+      "sessionId": "uDzzw1TlQO+9iXs3lGpKKg"
+    },
+    {
+      "name": "SparringSniper3",
+      "teamName": "Snipe",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52284,
+      "sessionId": "KBPXHxPtQKS+xXjS/xjY4A"
+    },
+    {
+      "name": "SparringSniper1",
+      "teamName": "Snipe",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 52283,
+      "sessionId": "qA0jW/OmTHePTE+9j5FkLw"
+    },
+    {
+      "name": "ChallengerOracle",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 52281,
+      "sessionId": "3eIh+HVDQRiqKM+/tjIdWQ"
+    }
+  ],
+  "finished": true,
+  "participants": [
+    {
+      "id": 1,
+      "sessionId": "/sIuE7VxR2aRV6KPLRhNnw",
+      "name": "ChallengerLancer",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 2,
+      "sessionId": "18yViJSfTwGAxEM6As/9gg",
+      "name": "ChallengerAegis",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 3,
+      "sessionId": "3eIh+HVDQRiqKM+/tjIdWQ",
+      "name": "ChallengerOracle",
+      "version": "0.2.0",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 4,
+      "sessionId": "KBPXHxPtQKS+xXjS/xjY4A",
+      "name": "SparringSniper3",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Sniper)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Snipe",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 5,
+      "sessionId": "qA0jW/OmTHePTE+9j5FkLw",
+      "name": "SparringSniper1",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Sniper)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Snipe",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 6,
+      "sessionId": "uDzzw1TlQO+9iXs3lGpKKg",
+      "name": "SparringSniper2",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Sniper)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Snipe",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    }
+  ],
+  "roundEndedEvents": [
+    {
+      "roundNumber": 1,
+      "turnNumber": 622,
+      "results": [
+        {
+          "id": 1,
+          "name": "Challenger",
+          "isTeam": true,
+          "version": "0.2.0",
+          "rank": 1,
+          "survival": 350,
+          "lastSurvivorBonus": 60,
+          "bulletDamage": 355,
+          "bulletKillBonus": 40,
+          "ramDamage": 1,
+          "ramKillBonus": 0,
+          "totalScore": 806,
+          "firstPlaces": 1,
+          "secondPlaces": 1,
+          "thirdPlaces": 1
+        },
+        {
+          "id": 2,
+          "name": "Snipe",
+          "isTeam": true,
+          "version": "0.1.0",
+          "rank": 2,
+          "survival": 100,
+          "lastSurvivorBonus": 0,
+          "bulletDamage": 240,
+          "bulletKillBonus": 14,
+          "ramDamage": 29,
+          "ramKillBonus": 0,
+          "totalScore": 384,
+          "firstPlaces": 0,
+          "secondPlaces": 0,
+          "thirdPlaces": 0
+        }
+      ],
+      "type": "RoundEndedEventForObserver"
+    }
+  ],
+  "final": {
+    "numberOfRounds": 1,
+    "results": [
+      {
+        "id": 1,
+        "name": "Challenger",
+        "isTeam": true,
+        "version": "0.2.0",
+        "rank": 1,
+        "survival": 350,
+        "lastSurvivorBonus": 60,
+        "bulletDamage": 355,
+        "bulletKillBonus": 40,
+        "ramDamage": 1,
+        "ramKillBonus": 0,
+        "totalScore": 806,
+        "firstPlaces": 1,
+        "secondPlaces": 1,
+        "thirdPlaces": 1
+      },
+      {
+        "id": 2,
+        "name": "Snipe",
+        "isTeam": true,
+        "version": "0.1.0",
+        "rank": 2,
+        "survival": 100,
+        "lastSurvivorBonus": 0,
+        "bulletDamage": 240,
+        "bulletKillBonus": 14,
+        "ramDamage": 29,
+        "ramKillBonus": 0,
+        "totalScore": 384,
+        "firstPlaces": 0,
+        "secondPlaces": 0,
+        "thirdPlaces": 0
+      }
+    ],
+    "type": "GameEndedEventForObserver"
+  },
+  "skippedTurns": 0,
+  "skippedTurnEventsPresent": false,
+  "skippedByBot": {},
+  "maxTurnSeen": 622,
+  "peakWorkingSetBytesByBotDir": {
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerOracle": 24367104,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerLancer": 24195072,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerAegis": 24334336,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Snipe3V3\\SparringSniper2": 24289280,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Snipe3V3\\SparringSniper1": 24346624,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Snipe3V3\\SparringSniper3": 24301568
+  },
+  "maxPeakWorkingSetBytes": 24367104,
+  "durationMs": 13026
+}

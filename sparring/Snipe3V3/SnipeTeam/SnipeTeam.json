@@ -1,0 +1,7 @@
+{
+  "name": "Snipe",
+  "version": "0.1.0",
+  "authors": ["ChallengerSparring"],
+  "description": "Sparring team Snipe",
+  "teamMembers": ["SparringSniper1", "SparringSniper2", "SparringSniper3"]
+}

@@ -1,0 +1,5640 @@
+{
+  "label": "v025_Focus_800x600",
+  "startedAt": "2026-12-29T11:04:52.771949500Z",
+  "gameType": "custom",
+  "arenaWidth": 800,
+  "arenaHeight": 600,
+  "tps": 60,
+  "numberOfRounds": 3,
+  "bootDirs": [
+    "D:/新C/结课任务/ChallengerTeam/dist/Challenger3V3/ChallengerTeam",
+    "D:/新C/结课任务/ChallengerTeam/sparring/Focus3V3/FocusTeam"
+  ],
+  "serverHandshake": {
+    "sessionId": "jAK5e6tvR9+Nc1E1SeRykw",
+    "name": "Robocode Tank Royale server",
+    "variant": "Tank Royale",
+    "version": "1.6.0",
+    "behaviorVersion": 2,
+    "gameTypes": [
+      "classic",
+      "custom",
+      "melee",
+      "1v1"
+    ],
+    "features": {
+      "debugMode": false,
+      "breakpointMode": false
+    },
+    "type": "ServerHandshake"
+  },
+  "bots": [
+    {
+      "name": "ChallengerLancer",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 61207,
+      "sessionId": "E2+JxiwfQUmnCB6IH2GR9g"
+    },
+    {
+      "name": "SparringFocus3",
+      "teamName": "Focus",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 61210,
+      "sessionId": "GsxyNkNDQaqD0i6fCc7hsg"
+    },
+    {
+      "name": "ChallengerAegis",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 61205,
+      "sessionId": "QxLHsmOSTNukl5zzHFzENg"
+    },
+    {
+      "name": "SparringFocus1",
+      "teamName": "Focus",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 61208,
+      "sessionId": "x94mJb9CSli9GS3xPniTyg"
+    },
+    {
+      "name": "SparringFocus2",
+      "teamName": "Focus",
+      "teamId": 2,
+      "host": "127.0.0.1",
+      "port": 61209,
+      "sessionId": "DhjpEq2MSx6MdqYZ8ccx9g"
+    },
+    {
+      "name": "ChallengerOracle",
+      "teamName": "Challenger",
+      "teamId": 1,
+      "host": "127.0.0.1",
+      "port": 61206,
+      "sessionId": "+a4Gr//YQn2Cm0IHECSvpQ"
+    }
+  ],
+  "finished": true,
+  "participants": [
+    {
+      "id": 1,
+      "sessionId": "+a4Gr//YQn2Cm0IHECSvpQ",
+      "name": "ChallengerOracle",
+      "version": "0.2.5",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.5",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 2,
+      "sessionId": "DhjpEq2MSx6MdqYZ8ccx9g",
+      "name": "SparringFocus2",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Focus)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Focus",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 3,
+      "sessionId": "E2+JxiwfQUmnCB6IH2GR9g",
+      "name": "ChallengerLancer",
+      "version": "0.2.5",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.5",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 4,
+      "sessionId": "GsxyNkNDQaqD0i6fCc7hsg",
+      "name": "SparringFocus3",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Focus)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Focus",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 5,
+      "sessionId": "QxLHsmOSTNukl5zzHFzENg",
+      "name": "ChallengerAegis",
+      "version": "0.2.5",
+      "authors": [
+        "Challenger"
+      ],
+      "description": "Challenger 3v3 team bot",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 1,
+      "teamName": "Challenger",
+      "teamVersion": "0.2.5",
+      "isDroid": false,
+      "debuggerAttached": false
+    },
+    {
+      "id": 6,
+      "sessionId": "x94mJb9CSli9GS3xPniTyg",
+      "name": "SparringFocus1",
+      "version": "0.1.0",
+      "authors": [
+        "ChallengerSparring"
+      ],
+      "description": "Sparring opponent (Focus)",
+      "countryCodes": [
+        "CN"
+      ],
+      "gameTypes": [
+        "classic",
+        "custom",
+        "melee",
+        "1v1"
+      ],
+      "platform": "Java 17",
+      "programmingLang": "Java",
+      "teamId": 2,
+      "teamName": "Focus",
+      "teamVersion": "0.1.0",
+      "isDroid": false,
+      "debuggerAttached": false
+    }
+  ],
+  "roundEndedEvents": [
+    {
+      "roundNumber": 1,
+      "turnNumber": 334,
+      "results": [
+        {
+          "id": 1,
+          "name": "Challenger",
+          "isTeam": true,
+          "version": "0.2.5",
+          "rank": 1,
+          "survival": 450,
+          "lastSurvivorBonus": 90,
+          "bulletDamage": 260,
+          "bulletKillBonus": 27,
+          "ramDamage": 66,
+          "ramKillBonus": 0,
+          "totalScore": 894,
+          "firstPlaces": 1,
+          "secondPlaces": 1,
+          "thirdPlaces": 1
+        },
+        {
+          "id": 2,
+          "name": "Focus",
+          "isTeam": true,
+          "version": "0.1.0",
+          "rank": 2,
+          "survival": 0,
+          "lastSurvivorBonus": 0,
+          "bulletDamage": 140,
+          "bulletKillBonus": 0,
+          "ramDamage": 67,
+          "ramKillBonus": 0,
+          "totalScore": 207,
+          "firstPlaces": 0,
+          "secondPlaces": 0,
+          "thirdPlaces": 0
+        }
+      ],
+      "type": "RoundEndedEventForObserver"
+    },
+    {
+      "roundNumber": 2,
+      "turnNumber": 328,
+      "results": [
+        {
+          "id": 1,
+          "name": "Challenger",
+          "isTeam": true,
+          "version": "0.2.5",
+          "rank": 1,
+          "survival": 900,
+          "lastSurvivorBonus": 180,
+          "bulletDamage": 548,
+          "bulletKillBonus": 53,
+          "ramDamage": 72,
+          "ramKillBonus": 0,
+          "totalScore": 1754,
+          "firstPlaces": 2,
+          "secondPlaces": 2,
+          "thirdPlaces": 2
+        },
+        {
+          "id": 2,
+          "name": "Focus",
+          "isTeam": true,
+          "version": "0.1.0",
+          "rank": 2,
+          "survival": 0,
+          "lastSurvivorBonus": 0,
+          "bulletDamage": 230,
+          "bulletKillBonus": 0,
+          "ramDamage": 107,
+          "ramKillBonus": 0,
+          "totalScore": 337,
+          "firstPlaces": 0,
+          "secondPlaces": 0,
+          "thirdPlaces": 0
+        }
+      ],
+      "type": "RoundEndedEventForObserver"
+    },
+    {
+      "roundNumber": 3,
+      "turnNumber": 271,
+      "results": [
+        {
+          "id": 1,
+          "name": "Challenger",
+          "isTeam": true,
+          "version": "0.2.5",
+          "rank": 1,
+          "survival": 1350,
+          "lastSurvivorBonus": 270,
+          "bulletDamage": 836,
+          "bulletKillBonus": 58,
+          "ramDamage": 95,
+          "ramKillBonus": 0,
+          "totalScore": 2609,
+          "firstPlaces": 3,
+          "secondPlaces": 3,
+          "thirdPlaces": 3
+        },
+        {
+          "id": 2,
+          "name": "Focus",
+          "isTeam": true,
+          "version": "0.1.0",
+          "rank": 2,
+          "survival": 0,
+          "lastSurvivorBonus": 0,
+          "bulletDamage": 380,
+          "bulletKillBonus": 0,
+          "ramDamage": 264,
+          "ramKillBonus": 0,
+          "totalScore": 644,
+          "firstPlaces": 0,
+          "secondPlaces": 0,
+          "thirdPlaces": 0
+        }
+      ],
+      "type": "RoundEndedEventForObserver"
+    }
+  ],
+  "battleEvents": [
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 32,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 32,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 37,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 46,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 46,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 47,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 48,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 49,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 49,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 52,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 55,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 55,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 56,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 61,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 61,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 62,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 62,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 63,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 65,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 66,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 67,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 67,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 69,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 70,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 73,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 77,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 79,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 81,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 82,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 82,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 83,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 85,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 88,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 89,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 92,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 13.0,
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 94,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 96,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 96,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 96,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 97,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 98,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 99,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 99,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 100,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 100,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 100,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 101,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 101,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 101,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 101,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 101,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 102,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 102,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 102,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 103,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 103,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 104,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 104,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 104,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 104,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 105,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 105,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 106,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 106,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 107,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 107,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 108,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 108,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 109,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 109,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 109,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 110,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 110,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 111,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 111,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 112,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 0.8
+    },
+    {
+      "turn": 112,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 112,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 113,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 113,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 114,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 1.3666666666666665
+    },
+    {
+      "turn": 114,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 114,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 115,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 115,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 115,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 115,
+      "type": "BotDeathEvent",
+      "victimId": 4
+    },
+    {
+      "turn": 119,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 119,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 120,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 122,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 1.85
+    },
+    {
+      "turn": 124,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 124,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 126,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 127,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 129,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 1.6
+    },
+    {
+      "turn": 133,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 133,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 134,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 134,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 137,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.25
+    },
+    {
+      "turn": 137,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 140,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 141,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 142,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 0.8
+    },
+    {
+      "turn": 144,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 147,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 147,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 1.3666666666666665
+    },
+    {
+      "turn": 147,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 9.100000000000001,
+      "ownerId": 5,
+      "power": 1.85
+    },
+    {
+      "turn": 149,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 152,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 7.6000000000000005,
+      "ownerId": 3,
+      "power": 1.6
+    },
+    {
+      "turn": 153,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 155,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 155,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 159,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 162,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 164,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 169,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.25
+    },
+    {
+      "turn": 170,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 173,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 173,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 173,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 174,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 177,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 177,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 177,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 179,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 181,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 185,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 185,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 188,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 190,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 192,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 194,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 194,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 195,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 200,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 201,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 203,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 13.0,
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 206,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 209,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 209,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 210,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 211,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 213,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 214,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 214,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 215,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 221,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 224,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 224,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 228,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 228,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 230,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 231,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 232,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 235,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 236,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 240,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 3,
+      "rammed": true
+    },
+    {
+      "turn": 240,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 242,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 243,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 243,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 249,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 250,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 251,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 251,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 251,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 257,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 258,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 258,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 266,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 266,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 267,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 267,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 268,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 273,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 276,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 277,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 284,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 284,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 285,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 16.0,
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 286,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 287,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 291,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 291,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 0.8
+    },
+    {
+      "turn": 291,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 294,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 294,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 294,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 297,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 298,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 299,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 302,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 305,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 305,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 305,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 306,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 306,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 306,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 307,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 307,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 308,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 308,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 308,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 308,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 309,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 309,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 310,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 310,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 311,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 311,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 311,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 311,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 312,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 312,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 312,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 312,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 313,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 313,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 313,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 313,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 314,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 314,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 314,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 314,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 314,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 314,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 314,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 314,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 315,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 315,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 315,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 315,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 317,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 0.9166666666666666
+    },
+    {
+      "turn": 317,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 317,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 317,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 317,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 317,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 318,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 318,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 318,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 318,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 318,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 3.6666666666666665,
+      "ownerId": 3,
+      "power": 0.9166666666666666
+    },
+    {
+      "turn": 318,
+      "type": "BotDeathEvent",
+      "victimId": 6
+    },
+    {
+      "turn": 319,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 319,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 320,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 320,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 321,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 321,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 321,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 322,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 322,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 323,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 323,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 324,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 324,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 325,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 325,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 326,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 326,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 326,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 0.8
+    },
+    {
+      "turn": 327,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 327,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 328,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 328,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 329,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 329,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 330,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 330,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 330,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 331,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 331,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 331,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 331,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 332,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 332,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 333,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 333,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 334,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 334,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 334,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 16.0,
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 334,
+      "type": "BotDeathEvent",
+      "victimId": 2
+    },
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.25
+    },
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 33,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 33,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 37,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 37,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 40,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": false
+    },
+    {
+      "turn": 40,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 47,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 47,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 56,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 57,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 58,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 58,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 59,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.25
+    },
+    {
+      "turn": 60,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 62,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 63,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 64,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 65,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 70,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 73,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 73,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 81,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 82,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 10.0,
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 83,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 83,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 88,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 88,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 88,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 90,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 10.0,
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 93,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 93,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 95,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 98,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 100,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 100,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 3,
+      "rammed": true
+    },
+    {
+      "turn": 100,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 103,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 103,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 103,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 104,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 104,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 105,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 107,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 107,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 108,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 110,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 111,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 115,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 0.6666666666666666
+    },
+    {
+      "turn": 116,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 2.6666666666666665,
+      "ownerId": 5,
+      "power": 0.6666666666666666
+    },
+    {
+      "turn": 116,
+      "type": "BotDeathEvent",
+      "victimId": 4
+    },
+    {
+      "turn": 118,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 120,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 121,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 121,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 124,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 126,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 127,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 13.0,
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 128,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 130,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 134,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 135,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 137,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 137,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 139,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 13.0,
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 141,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 143,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 143,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 150,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 151,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 151,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 152,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 152,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 156,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 157,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 159,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 161,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 165,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 168,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 168,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 168,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 172,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 172,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 173,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 174,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 174,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 175,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 176,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 176,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 176,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 177,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 177,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 178,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 178,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 179,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 179,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 179,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 180,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 180,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 180,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 181,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 181,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 182,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 182,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 182,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 183,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 183,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 184,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 184,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 184,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 184,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 185,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 185,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 185,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 186,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 186,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 187,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 187,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 189,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 189,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 190,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 190,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 190,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 190,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 10.0,
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 196,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 197,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 197,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 197,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 198,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 10.0,
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 199,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 201,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 202,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 209,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 215,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 215,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 216,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 219,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 220,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 220,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 223,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 223,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 3,
+      "rammed": true
+    },
+    {
+      "turn": 223,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 223,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 224,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 224,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 224,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 225,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 226,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 229,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 230,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 16.0,
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 238,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 239,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 239,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 0.8
+    },
+    {
+      "turn": 241,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 241,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 13.0,
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 246,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 1.3833333333333322
+    },
+    {
+      "turn": 249,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 6.299999999999994,
+      "ownerId": 3,
+      "power": 1.3833333333333322
+    },
+    {
+      "turn": 249,
+      "type": "BotDeathEvent",
+      "victimId": 2
+    },
+    {
+      "turn": 251,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 254,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 256,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 259,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 3,
+      "rammed": true
+    },
+    {
+      "turn": 259,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 261,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 261,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 261,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 262,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 262,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 3,
+      "rammed": true
+    },
+    {
+      "turn": 262,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 262,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 263,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 3,
+      "rammed": true
+    },
+    {
+      "turn": 263,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 264,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 3,
+      "rammed": false
+    },
+    {
+      "turn": 264,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 265,
+      "type": "BulletHitWallEvent",
+      "ownerId": 2,
+      "power": 0.8
+    },
+    {
+      "turn": 266,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 3,
+      "rammed": false
+    },
+    {
+      "turn": 266,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 266,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 275,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 276,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 278,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 279,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 281,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 289,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 291,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 291,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 295,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 296,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 302,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 303,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 306,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 0.8
+    },
+    {
+      "turn": 306,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 307,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.5
+    },
+    {
+      "turn": 312,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 313,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.8166666666666846
+    },
+    {
+      "turn": 316,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 323,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 323,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 328,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 14.900000000000109,
+      "ownerId": 5,
+      "power": 2.8166666666666846
+    },
+    {
+      "turn": 328,
+      "type": "BotDeathEvent",
+      "victimId": 6
+    },
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 31,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 32,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 33,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.25
+    },
+    {
+      "turn": 33,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 35,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 35,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 39,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 39,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 42,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 43,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 43,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 45,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 45,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 47,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 47,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 47,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 48,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 48,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 49,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 49,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 49,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 49,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 49,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 49,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 49,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": false
+    },
+    {
+      "turn": 50,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 50,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 51,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 51,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 52,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 52,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 53,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 53,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 53,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 54,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 54,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 55,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 55,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 56,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 56,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 57,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 57,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 58,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 58,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 59,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 59,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 60,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 60,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 60,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 61,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 61,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 62,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 62,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 62,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 62,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 62,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 63,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 63,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 63,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 63,
+      "type": "BulletHitWallEvent",
+      "ownerId": 5,
+      "power": 2.25
+    },
+    {
+      "turn": 64,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 64,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 64,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 64,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 65,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 65,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 65,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 66,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 66,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 66,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 67,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 67,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 68,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 68,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 68,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 10.0,
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 68,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 69,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 69,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 70,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 70,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 70,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 71,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 71,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 71,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 72,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 72,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 73,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 73,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 74,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 74,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 75,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 75,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 76,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 76,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 77,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 77,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 77,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 77,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 78,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 78,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 79,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 79,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 80,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 80,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 80,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 81,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 81,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 82,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 82,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 82,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 83,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 83,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 84,
+      "type": "BulletFiredEvent",
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 84,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 84,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 85,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 85,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 85,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 85,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 86,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 86,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 86,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 10.0,
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 87,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 87,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 88,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 88,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 89,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 89,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 90,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 90,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 91,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 91,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 92,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 92,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 92,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 93,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 93,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 93,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 93,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 93,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 93,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 94,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 94,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 94,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 94,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 95,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.4500000000000184
+    },
+    {
+      "turn": 95,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 95,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 95,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 95,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 96,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 96,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 96,
+      "type": "BotHitBotEvent",
+      "victimId": 2,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 96,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 2,
+      "rammed": true
+    },
+    {
+      "turn": 96,
+      "type": "BulletHitBotEvent",
+      "victimId": 2,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 96,
+      "type": "BotDeathEvent",
+      "victimId": 2
+    },
+    {
+      "turn": 97,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 2,
+      "power": 2.0
+    },
+    {
+      "turn": 98,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 98,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 99,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 99,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 99,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 100,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 100,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 100,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 101,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 101,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 103,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 103,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 103,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 10.0,
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 104,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 104,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 105,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 105,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 106,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 106,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 107,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": false
+    },
+    {
+      "turn": 107,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 108,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": false
+    },
+    {
+      "turn": 108,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 109,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": false
+    },
+    {
+      "turn": 109,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 111,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 111,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 113,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 12.70000000000011,
+      "ownerId": 3,
+      "power": 2.4500000000000184
+    },
+    {
+      "turn": 114,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 115,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 117,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 118,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 121,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 126,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 126,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 126,
+      "type": "BulletHitBotEvent",
+      "victimId": 1,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 132,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 132,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 139,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 140,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 140,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 141,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 141,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 142,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 10.0,
+      "ownerId": 3,
+      "power": 2.0
+    },
+    {
+      "turn": 143,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 147,
+      "type": "BulletFiredEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 147,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 151,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 153,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 153,
+      "type": "BulletHitWallEvent",
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 153,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 4,
+      "power": 2.0
+    },
+    {
+      "turn": 153,
+      "type": "BulletHitBotEvent",
+      "victimId": 4,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 155,
+      "type": "BulletHitBotEvent",
+      "victimId": 5,
+      "damage": 13.0,
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 156,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 156,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 157,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 157,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 157,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 158,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 158,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 158,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 159,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 159,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 160,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 160,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 160,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 161,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 161,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 162,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 162,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 163,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 163,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 163,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 163,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 163,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 3,
+      "power": 3.0
+    },
+    {
+      "turn": 164,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 164,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 167,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 3,
+      "rammed": true
+    },
+    {
+      "turn": 167,
+      "type": "BotHitBotEvent",
+      "victimId": 3,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 167,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 4,
+      "rammed": true
+    },
+    {
+      "turn": 167,
+      "type": "BotHitBotEvent",
+      "victimId": 4,
+      "botId": 5,
+      "rammed": false
+    },
+    {
+      "turn": 167,
+      "type": "BotDeathEvent",
+      "victimId": 4
+    },
+    {
+      "turn": 169,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 172,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 172,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 175,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 1.5
+    },
+    {
+      "turn": 177,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 177,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 7.0,
+      "ownerId": 3,
+      "power": 1.5
+    },
+    {
+      "turn": 179,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 179,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 188,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 189,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 190,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 198,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 199,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 203,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 204,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 206,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 1.5
+    },
+    {
+      "turn": 214,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 216,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 216,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 2.5
+    },
+    {
+      "turn": 217,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 14.5,
+      "ownerId": 5,
+      "power": 2.75
+    },
+    {
+      "turn": 218,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 221,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 1.5
+    },
+    {
+      "turn": 221,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 222,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 231,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 231,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": true
+    },
+    {
+      "turn": 235,
+      "type": "BotHitBotEvent",
+      "victimId": 6,
+      "botId": 5,
+      "rammed": true
+    },
+    {
+      "turn": 235,
+      "type": "BotHitBotEvent",
+      "victimId": 5,
+      "botId": 6,
+      "rammed": false
+    },
+    {
+      "turn": 236,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 1.5
+    },
+    {
+      "turn": 236,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 236,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 238,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 1.6
+    },
+    {
+      "turn": 238,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 242,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 242,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 247,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 1.5
+    },
+    {
+      "turn": 251,
+      "type": "BulletFiredEvent",
+      "ownerId": 3,
+      "power": 1.5
+    },
+    {
+      "turn": 253,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 253,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 254,
+      "type": "BulletHitWallEvent",
+      "ownerId": 3,
+      "power": 1.5
+    },
+    {
+      "turn": 256,
+      "type": "BulletHitWallEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 257,
+      "type": "BulletFiredEvent",
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 258,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 16.0,
+      "ownerId": 5,
+      "power": 3.0
+    },
+    {
+      "turn": 264,
+      "type": "BulletHitBotEvent",
+      "victimId": 3,
+      "damage": 10.0,
+      "ownerId": 6,
+      "power": 2.0
+    },
+    {
+      "turn": 267,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 10.0,
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 268,
+      "type": "BulletFiredEvent",
+      "ownerId": 1,
+      "power": 1.4666666666666757
+    },
+    {
+      "turn": 270,
+      "type": "BulletFiredEvent",
+      "ownerId": 5,
+      "power": 1.4666666666666757
+    },
+    {
+      "turn": 270,
+      "type": "BulletHitWallEvent",
+      "ownerId": 1,
+      "power": 2.0
+    },
+    {
+      "turn": 271,
+      "type": "BulletHitBotEvent",
+      "victimId": 6,
+      "damage": 6.800000000000054,
+      "ownerId": 1,
+      "power": 1.4666666666666757
+    },
+    {
+      "turn": 271,
+      "type": "BotDeathEvent",
+      "victimId": 6
+    }
+  ],
+  "final": {
+    "numberOfRounds": 3,
+    "results": [
+      {
+        "id": 1,
+        "name": "Challenger",
+        "isTeam": true,
+        "version": "0.2.5",
+        "rank": 1,
+        "survival": 1350,
+        "lastSurvivorBonus": 270,
+        "bulletDamage": 836,
+        "bulletKillBonus": 58,
+        "ramDamage": 95,
+        "ramKillBonus": 0,
+        "totalScore": 2609,
+        "firstPlaces": 3,
+        "secondPlaces": 3,
+        "thirdPlaces": 3
+      },
+      {
+        "id": 2,
+        "name": "Focus",
+        "isTeam": true,
+        "version": "0.1.0",
+        "rank": 2,
+        "survival": 0,
+        "lastSurvivorBonus": 0,
+        "bulletDamage": 380,
+        "bulletKillBonus": 0,
+        "ramDamage": 264,
+        "ramKillBonus": 0,
+        "totalScore": 644,
+        "firstPlaces": 0,
+        "secondPlaces": 0,
+        "thirdPlaces": 0
+      }
+    ],
+    "type": "GameEndedEventForObserver"
+  },
+  "skippedTurns": 0,
+  "skippedTurnEventsPresent": false,
+  "skippedByBot": {},
+  "maxTurnSeen": 334,
+  "peakWorkingSetBytesByBotDir": {
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerOracle": 24133632,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerLancer": 24330240,
+    "D:\\��C\\�������\\ChallengerTeam\\dist\\Challenger3V3\\ChallengerAegis": 24326144,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Focus3V3\\SparringFocus2": 24252416,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Focus3V3\\SparringFocus1": 24223744,
+    "D:\\��C\\�������\\ChallengerTeam\\sparring\\Focus3V3\\SparringFocus3": 24121344
+  },
+  "maxPeakWorkingSetBytes": 24330240,
+  "durationMs": 18190
+}
